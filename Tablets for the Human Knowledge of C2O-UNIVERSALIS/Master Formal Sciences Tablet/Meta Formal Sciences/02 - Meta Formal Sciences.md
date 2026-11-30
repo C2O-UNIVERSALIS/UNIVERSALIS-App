@@ -76,6 +76,22 @@ The mathematical investigation of mathematics, mathematical theories and their f
 
 Metamathematics and foundational research are supported by MSC2020 and the established literature on Hilbert's programme and proof theory. [AMS — Mathematics Subject Classification](https://mathscinet.ams.org/mathscinet/msc/msc2020.html?t=03-XX) · [Stanford Encyclopedia — Hilbert's Program](https://plato.stanford.edu/entries/hilbert-program/) · [Stanford Encyclopedia — Proof Theory](https://plato.stanford.edu/entries/proof-theory/)
 
+### 2.A — Axiom and theorem dependencies
+
+- Axiom footprint of a theorem
+- Minimal hypotheses of a theorem
+- Independent axiom sets
+- Redundant axioms in a presentation
+- Conservative definitional extension
+- Relative interpretation of arithmetic
+- Equiconsistency versus equivalence of theories
+- Formalization fidelity to informal statements
+- Metatheoretic separation of existence and constructibility
+
+**Research question:** Which assumptions are indispensable, and what weaker theory can still derive the statement?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://mathscinet.ams.org/mathscinet/msc/msc2020.html?t=03-XX). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
+
 ## 3. Metalogic
 
 The investigation of the properties, structures, validity and limitations of logical systems.
@@ -123,6 +139,22 @@ The investigation of the properties, structures, validity and limitations of log
 - Metaconsequence
 - Logic of Provability
 
+### 3.A — Comparative consequence and semantics
+
+- Structural rules of consequence relations
+- Monotonicity of consequence
+- Compactness relative to language fragments
+- Strong versus weak completeness
+- Local versus global consequence
+- Admissibility versus derivability of rules
+- Logical translations preserving validity
+- Countermodel completeness
+- Consequence under inconsistent premises
+
+**Research question:** Is the theorem about derivability, semantic consequence, or a translation between calculi?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://plato.stanford.edu/entries/proof-theory/index.html). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
+
 ## 4. Proof Theory and Metaproof
 
 The formal investigation of proofs, proof systems and the properties of mathematical demonstration.
@@ -166,6 +198,24 @@ The formal investigation of proofs, proof systems and the properties of mathemat
 
 These areas investigate not merely what can be demonstrated, but the structures and capabilities of demonstration itself. [Stanford Encyclopedia — Proof Theory](https://plato.stanford.edu/entries/proof-theory/)
 
+### 4.A — Proof objects and trust
+
+- Proof term checking
+- Independent proof replay
+- Proof certificate formats
+- Trusted kernel assumptions
+- Proof irrelevance versus proof relevance
+- Normalization strategy independence
+- Cut elimination versus proof normalization
+- Proof extraction of constructive witnesses
+- Axiom dependency inspection
+- Compiler trust in proof by computation
+- Statement equivalence checking
+
+**Research question:** Does a checker verify the intended statement, and on which axioms and trusted components does acceptance depend?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://lean-lang.org/doc/reference/latest/ValidatingProofs/). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
+
 ## 5. Model Theory and Formal Semantics
 
 The study of relationships between formal expressions, mathematical structures and interpretations.
@@ -207,6 +257,23 @@ The study of relationships between formal expressions, mathematical structures a
 - Relationships Between Syntax and Semantics
 
 Model theory provides a recognized scientific foundation for investigating how formal languages relate to the structures in which they are interpreted. [Stanford Encyclopedia — Model Theory](https://plato.stanford.edu/entries/model-theory/)
+
+### 5.A — Model classes and preservation
+
+- Elementary class axiomatizability
+- Elementary substructure criteria
+- Definitional equivalence of model classes
+- Model-theoretic interpretation parameters
+- Categoricity relative to cardinality
+- Model completeness criteria
+- Quantifier elimination as a definability guarantee
+- Preservation under substructures and extensions
+- Finite-model definability limitations
+- Semantic equivalence versus structural isomorphism
+
+**Research question:** What model class is quantified over, and what notion of preservation or equivalence is intended?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://mathscinet.ams.org/msc/msc2020.html?btn=Current&t=03C57). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
 
 ## 6. Foundational Set, Type and Category Theories
 
@@ -276,6 +343,23 @@ Model theory provides a recognized scientific foundation for investigating how f
 
 Set theory, type theory and categorical foundations offer distinct but interconnected approaches to the organization and formalization of mathematics. [AMS — Mathematics Subject Classification](https://mathscinet.ams.org/mathscinet/msc/msc2020.html?t=03-XX) · [Stanford Encyclopedia — Type Theory](https://plato.stanford.edu/entries/type-theory/)
 
+### 6.A — Foundational comparison and size
+
+- Universe level discipline
+- Cumulative versus noncumulative universes
+- Predicativity of universe constructions
+- Choice principles in constructive foundations
+- Propositional versus definitional equality
+- Transport along identity proofs
+- Set-theoretic models of type theories
+- Categorical models of dependent types
+- Coherence conditions for categorical semantics
+- Relative consistency of foundational extensions
+
+**Research question:** Which size, equality and choice conventions underlie a foundational comparison?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://mathscinet.ams.org/mathscinet/msc/msc2020.html?t=03-XX). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
+
 ## 7. Metatheory and Formal Theory Construction
 
 The comparative study and development of formal theories.
@@ -315,6 +399,23 @@ The comparative study and development of formal theories.
 - Cross-Theory Compatibility
 - Cross-Theory Expressiveness
 - Theory Unification
+
+### 7.A — Theory presentation and change
+
+- Signature morphisms
+- Translation of axioms along signature morphisms
+- Theory morphism correctness
+- Conservative theory extension tests
+- Definitional expansion and reducts
+- Theory amalgamation conditions
+- Interpretation composition
+- Equivalence of alternative axiom presentations
+- Conflict detection in imported theories
+- Dependency closure of formal libraries
+
+**Research question:** Does extending or combining theories preserve previous claims, and under which interpretation?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://mathscinet.ams.org/mathscinet/msc/msc2020.html?t=03-XX). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
 
 ## 8. Metacomputation and Computational Foundations
 
@@ -386,6 +487,23 @@ The comparative study and development of formal theories.
 
 Computability and recursion theory are established mathematical research areas. Philosophy of computer science additionally examines the nature, interpretation, specification and validation of computation. [AMS — Mathematics Subject Classification](https://mathscinet.ams.org/mathscinet/msc/msc2020.html?t=03-XX) · [Stanford Encyclopedia — Philosophy of Computer Science](https://plato.stanford.edu/entries/computer-science/)
 
+### 8.A — Computational models and semantics
+
+- Extensional versus intensional computation
+- Effectivity assumptions of Church–Turing thesis
+- Machine-model equivalence proof
+- Simulation overhead between models
+- Computability relative to oracles
+- Computable function versus computable representation
+- Partiality and divergence semantics
+- Termination versus total correctness
+- Computability of real-number representations
+- Resource-bounded simulation equivalence
+
+**Research question:** Which computation model and resource accounting make a claimed equivalence meaningful?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://plato.stanford.edu/archives/Win2023/entries/church-turing/). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
+
 ## 9. Formal Languages and Metalanguages
 
 - Metalanguage Theory
@@ -420,6 +538,23 @@ Computability and recursion theory are established mathematical research areas. 
 - Language Interoperability
 - Linguistic Formalization
 - Foundations of Symbolic Representation
+
+### 9.A — Metalanguage and binding
+
+- Object-language versus metalanguage variable scope
+- Capture-avoiding substitution lemmas
+- Alpha-equivalence invariance of semantics
+- Substitution compatibility of interpretation
+- Compositionality of denotation
+- Adequacy of operational semantics
+- Full abstraction criteria
+- Soundness of compiler translations
+- Hygiene of macro expansion
+- Formal grammar ambiguity detection
+
+**Research question:** Does translation preserve the designated meaning, observations and variable bindings?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://lean-lang.org/doc/reference/latest/). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
 
 ## 10. Foundations of Algorithms and Complexity
 
@@ -460,6 +595,23 @@ Computability and recursion theory are established mathematical research areas. 
 
 Unlike a general classification of algorithms, this division focuses on the theoretical guarantees, comparative properties and inherent limitations of algorithmic procedures.
 
+### 10.A — Algorithm guarantee methodology
+
+- Input encoding dependence of complexity
+- Worst-case versus amortized guarantee
+- Model-specific lower bound interpretation
+- Conditional complexity assumption audit
+- Reduction overhead accounting
+- Correctness of approximation guarantees
+- Randomized algorithm failure probability
+- Uniformity of algorithm families
+- Bit complexity of numerical computation
+- Optimality relative to a comparison class
+
+**Research question:** What exactly is guaranteed and against what baseline, cost model and input class?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://mathscinet.ams.org/mathscinet/msc/msc2020.html?t=03Dxx). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
+
 ## 11. Foundations of Probability
 
 The investigation of the meaning, justification, assumptions and mathematical foundations of probability.
@@ -491,6 +643,23 @@ The investigation of the meaning, justification, assumptions and mathematical fo
 - Limits of Probabilistic Representation
 
 The distinction between mathematical probability and the interpretation of probability is well established in the philosophical literature. [Stanford Encyclopedia — Probability Interpretations](https://plato.stanford.edu/entries/probability-interpret/)
+
+### 11.A — Probability model justification
+
+- Probability assignment coherence
+- Conditional probability on null events
+- Regular conditional probability existence
+- Exchangeability versus independence assumptions
+- Finite versus countable additivity
+- Choice of sample-space representation
+- Probability measure extension conditions
+- Aleatory uncertainty model scope
+- Subjective credence versus physical chance
+- Interpretation of almost-sure statements
+
+**Research question:** Which probability space and interpretation support the inference, and which events are measurable?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://plato.stanford.edu/archives/sum2026/entries/statistics/). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
 
 ## 12. Foundations of Statistical Sciences
 
@@ -534,6 +703,25 @@ The distinction between mathematical probability and the interpretation of proba
 
 The philosophy of statistics investigates the conceptual foundations of statistical methods and their relationships to evidence, causality, measurement and scientific inference. [Stanford Encyclopedia — Philosophy of Statistics](https://plato.stanford.edu/entries/statistics/)
 
+### 12.A — Statistical inference validity
+
+- Estimand versus estimator distinction
+- Statistical identification versus estimation
+- Coverage of confidence procedures
+- Prior sensitivity of posterior inference
+- Likelihood principle versus stopping rules
+- Selection-adjusted inference validity
+- Multiplicity control assumptions
+- Calibration under model misspecification
+- Missing-data identification assumptions
+- External validation versus internal resampling
+- Sampling versus measurement uncertainty
+- Reproducibility of computational inference
+
+**Research question:** What is being estimated, what assumptions identify it, and what performance guarantee survives the study design?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://plato.stanford.edu/archives/sum2026/entries/statistics/). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
+
 ## 13. Foundations of Information Sciences
 
 - Philosophy of Information
@@ -567,6 +755,23 @@ The philosophy of statistics investigates the conceptual foundations of statisti
 - Information Uncertainty
 - Comparative Information Theories
 - Limits of Formal Information Representation
+
+### 13.A — Information measure interpretation
+
+- Entropy dependence on reference distributions
+- Discrete versus differential entropy
+- Invariance of mutual information under invertible transforms
+- Data-processing assumptions
+- Operational interpretation of channel capacity
+- Coding theorem achievability versus converse
+- Choice of universal machine in algorithmic information
+- Uncomputability of exact Kolmogorov complexity
+- Semantic versus Shannon information claims
+- Finite-blocklength versus asymptotic guarantees
+
+**Research question:** Which information measure is defined and does its operational interpretation match the claim?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://mathscinet.ams.org/mathscinet/info/docs/search-extras/search-msc). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
 
 ## 14. Formal Epistemology
 
@@ -612,6 +817,23 @@ The application of formal methods to knowledge, belief, justification and ration
 - Limits of Formalized Knowledge
 
 Formal epistemology is an established interdisciplinary research field that employs logic, mathematics, probability and decision theory to investigate epistemological questions. [Stanford Encyclopedia — Formal Epistemology](https://plato.stanford.edu/entries/formal-epistemology/)
+
+### 14.A — Epistemic model evaluation
+
+- Degrees of belief versus categorical belief
+- Coherence of credence assignments
+- Bayesian conditionalization assumptions
+- Jeffrey conditionalization
+- Evidence aggregation under dependence
+- Calibration versus discrimination of forecasts
+- Proper scoring rules for credences
+- Higher-order evidence and peer disagreement
+- Epistemic accessibility relation assumptions
+- Evidence under model uncertainty
+
+**Research question:** How do the proposed formal rules represent rational belief change, and when are competing rules distinguishable?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://plato.stanford.edu/entries/formal-epistemology/). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
 
 ## 15. Formal Ontology and Knowledge Representation Foundations
 
@@ -659,6 +881,24 @@ Formal epistemology is an established interdisciplinary research field that empl
 - Formal Knowledge Representation
 - Representational Adequacy
 - Representational Limitations
+
+### 15.A — Ontology semantics and identity
+
+- Open-world entailment versus data validation
+- Unique-name assumption audit
+- Identity criteria for modeled entities
+- Class equivalence versus extensional coincidence
+- Necessary versus sufficient membership conditions
+- Ontology satisfiability versus intended interpretation
+- Conservative extension of ontologies
+- Competency-question validation
+- Logical expressivity versus decidability
+- Alignment mappings with explicit semantics
+- Version-dependent entailment regression tests
+
+**Research question:** Does the ontology logically entail the intended proposition and avoid unintended entailments?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://www.w3.org/TR/owl2-direct-semantics/). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
 
 ## 16. Metamodeling and Formal Model Foundations
 
@@ -729,6 +969,25 @@ Formal epistemology is an established interdisciplinary research field that empl
 
 Metamodeling is supported by established modeling research and the Object Management Group's Meta Object Facility specification. Scientific model evaluation additionally draws on the philosophy of modeling and computational verification and validation. [Object Management Group — Meta Object Facility](https://www.omg.org/spec/MOF/) · [Stanford Encyclopedia — Models in Science](https://plato.stanford.edu/entries/models-science/) · [NIST — Modeling and Uncertainty Quantification](https://www.nist.gov/publications/methods-uncertainty-quantification-computational-modeling-and-simulation-harmonizing)
 
+### 16.A — Model credibility and abstraction
+
+- Context of use of a model
+- Model influence on a decision
+- Consequence of model error
+- Risk-proportionate credibility assessment
+- Calibration identifiability audit
+- Model-form discrepancy separation
+- Verification versus empirical validation evidence
+- Extrapolation beyond validation domain
+- Surrogate adequacy for intended observables
+- Uncertainty propagation across coupled models
+- Model sensitivity to boundary definitions
+- Abstraction error bounds
+
+**Research question:** What evidence is necessary for this model to support this intended decision, and where does the evidence stop?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://doi.org/10.6028/NIST.AMS.100-85). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
+
 ## 17. Metasystems and Systems Science Foundations
 
 *An interdisciplinary organizing division concerned with the foundations and methodologies of systems investigation.*
@@ -766,6 +1025,23 @@ Metamodeling is supported by established modeling research and the Object Manage
 - System Methodology Evaluation
 - System Representation Limitations
 
+### 17.A — System boundaries and decomposition
+
+- Boundary-relative system identity
+- Compositionality of invariants
+- Refinement between system abstractions
+- Hidden state identifiability
+- Interface assumption compatibility
+- Environment assumption completeness
+- Emergent property attribution
+- System decomposition nonuniqueness
+- Fault containment assumption audit
+- System-level assurance from component evidence
+
+**Research question:** When can properties of components justify a system-level conclusion?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://www.ieeecss.org/activities/technical-committees). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
+
 ## 18. Foundations of Cybernetics and Control
 
 - Foundations of Cybernetics
@@ -796,6 +1072,23 @@ Metamodeling is supported by established modeling research and the Object Manage
 - Control and Uncertainty Relationships
 - Comparative Control Methodologies
 - Fundamental Limits of Control
+
+### 18.A — Control-theoretic guarantees
+
+- Internal stability versus input-output stability
+- Controllability versus stabilizability
+- Observability versus detectability
+- Robustness margin interpretation
+- State-estimation model mismatch
+- Feasibility of constrained feedback
+- Recursive feasibility assumptions
+- Invariance under bounded disturbances
+- Controller proof domain of attraction
+- Sampled implementation versus continuous-time proof
+
+**Research question:** Which assumptions support stability, feasibility or safety of the closed-loop system?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://www.ieeecss.org/activities/technical-committees). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
 
 ## 19. Foundations of Complexity and Network Sciences
 
@@ -849,6 +1142,23 @@ Metamodeling is supported by established modeling research and the Object Manage
 - Multilayer Network Foundations
 - Comparative Network Methodologies
 
+### 19.A — Complexity and network inference
+
+- Choice of complexity measure
+- Algorithmic complexity versus dynamical complexity
+- Normalization of network statistics
+- Null-model dependence of network significance
+- Graph sampling bias
+- Identifiability of latent network topology
+- Community detection resolution limitations
+- Finite-size effects in complexity claims
+- Sensitivity of emergence measures to coarse-graining
+- Network convergence mode compatibility
+
+**Research question:** Does the selected measure capture the phenomenon rather than a sampling or modeling artifact?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://mathscinet.ams.org/mathscinet/info/docs/search-extras/search-msc). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
+
 ## 20. Foundations of Decision Sciences and Rationality
 
 - Philosophy of Decision Theory
@@ -887,6 +1197,23 @@ Metamodeling is supported by established modeling research and the Object Manage
 
 Decision theory, causal decision theory and social choice theory provide established foundations for these investigations. [Stanford Encyclopedia — Decision Theory](https://plato.stanford.edu/entries/decision-theory/) · [Stanford Encyclopedia — Social Choice Theory](https://plato.stanford.edu/entries/social-choice/)
 
+### 20.A — Decision axioms and value assumptions
+
+- Representation of preference by utility functions
+- Utility scale invariance
+- Expected utility axioms audit
+- Interpersonal utility comparability assumptions
+- Risk versus ambiguity distinction
+- Time consistency of policies
+- Preference reversal models
+- Uncertainty in value weights
+- Robustness of rankings to criteria scaling
+- Normative versus descriptive decision evidence
+
+**Research question:** What value assumptions are necessary for a formal decision rule to justify a ranking?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://plato.stanford.edu/entries/formal-epistemology/). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
+
 ## 21. Foundations of Game Theory
 
 - Philosophy of Game Theory
@@ -924,6 +1251,23 @@ Decision theory, causal decision theory and social choice theory provide establi
 - Comparative Game-Theoretic Methodologies
 - Game-Theoretic Paradoxes
 - Limits of Strategic Modeling
+
+### 21.A — Game solution validity
+
+- Equilibrium existence assumptions
+- Equilibrium selection under multiplicity
+- Common knowledge of rationality assumptions
+- Information structure dependence
+- Solution concept refinement validity
+- Mechanism incentive assumptions
+- Individual rationality versus social welfare
+- Cooperative value allocation axioms
+- Strategic model sensitivity to payoff specification
+- Empirical validation of behavioral game assumptions
+
+**Research question:** Under which information, payoff and rationality conditions does the solution concept apply?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://mathscinet.ams.org/mathscinet/info/docs/search-extras/search-msc). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
 
 ## 22. Foundations of Operations Research and Optimization
 
@@ -964,6 +1308,24 @@ Decision theory, causal decision theory and social choice theory provide establi
 - Fundamental Limits of Optimization
 
 The No-Free-Lunch theorems provide an important example of meta-level optimization research, establishing limits on universal algorithmic superiority under particular mathematical assumptions. [IBM Research — No-Free-Lunch Theorems for Optimization](https://research.ibm.com/publications/no-free-lunch-theorems-for-optimization)
+
+### 22.A — Optimization formulation and certificates
+
+- Equivalence of optimization formulations
+- Constraint qualification audit
+- Existence versus attainment of an optimum
+- Local versus global optimality certificates
+- Strong duality conditions
+- Duality gap interpretation
+- Relaxation tightness
+- Stopping tolerance versus optimality gap
+- Numerical feasibility verification
+- Multiobjective scalarization limitations
+- Robustness to objective misspecification
+
+**Research question:** Is an optimality claim justified by the formulation, hypotheses and independently checkable certificate?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://stanford.edu/~boyd/cvxbook/). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
 
 ## 23. Foundations of Artificial Intelligence and Learning
 
@@ -1031,6 +1393,26 @@ The No-Free-Lunch theorems provide an important example of meta-level optimizati
 
 Formal learning theory investigates learnability, inductive inference and the conditions under which learning procedures succeed or fail. [Stanford Encyclopedia — Formal Learning Theory](https://plato.stanford.edu/entries/learning-formal/)
 
+### 23.A — Learning assumptions and assurance
+
+- Train-test independence assumptions
+- Data-generating distribution assumptions
+- Generalization bounds and hypothesis-class assumptions
+- Identifiability of learning targets
+- Calibration under distribution shift
+- Label quality and construct validity
+- Benchmark leakage assessment
+- Model selection bias
+- Uncertainty of comparative performance estimates
+- External validity of robustness tests
+- Fairness metric incompatibility conditions
+- Human oversight as an empirical design question
+- AI risk assessment by context of use
+
+**Research question:** What theoretical or empirical evidence supports learning, validity or deployment-specific performance claims?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://www.nist.gov/itl/ai-risk-management-framework). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
+
 ## 24. Foundations of Measurement and Quantification
 
 - Philosophy of Measurement
@@ -1073,6 +1455,23 @@ Formal learning theory investigates learnability, inductive inference and the co
 
 The philosophy and mathematics of measurement are established areas of research that investigate how quantities and relationships can be represented numerically. [Stanford Encyclopedia — Measurement in Science](https://plato.stanford.edu/entries/measurement-science/)
 
+### 24.A — Measurement meaning and uncertainty
+
+- Admissible transformations of measurement scales
+- Measurand definition adequacy
+- Model uncertainty versus input uncertainty
+- Metrological traceability chain
+- Uncertainty budget completeness
+- Correlation of input quantities
+- Coverage probability interpretation
+- Measurement procedure reproducibility conditions
+- Invariance of comparisons under rescaling
+- Construct validity versus repeatability
+
+**Research question:** Does the quantity and its uncertainty support the intended comparison, with traceable assumptions?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://www.bipm.org/en/committees/jc/jcgm/publications/). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
+
 ## 25. Foundations of Cryptography, Privacy and Coding
 
 - Mathematical Foundations of Cryptography
@@ -1106,6 +1505,25 @@ The philosophy and mathematics of measurement are established areas of research 
 - Information Capacity Limits
 - Cryptographic Verification Methodologies
 - Fundamental Security Limitations
+
+### 25.A — Security and privacy guarantees
+
+- Security experiment specification
+- Adversary capabilities and resource bounds
+- Reduction loss accounting
+- Security parameter interpretation
+- Computational versus statistical secrecy
+- Composition assumptions in cryptographic proofs
+- Standardized primitive versus secure implementation
+- Neighboring-dataset relation in privacy definitions
+- Privacy unit and contribution bounds
+- Privacy budget composition
+- Threat-model mismatch assessment
+- Security claim revision after assumption changes
+
+**Research question:** What threat model, definition and composition assumptions are actually covered by the proof?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://csrc.nist.gov/pubs/sp/800/226/final). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
 
 ## 26. Foundations of Uncertainty, Risk and Reliability
 
@@ -1146,6 +1564,23 @@ The philosophy and mathematics of measurement are established areas of research 
 - Limits of Risk Quantification
 - Limits of Reliability Prediction
 
+### 26.A — Risk and reliability inference
+
+- Risk measure axioms and coherence
+- Tail model sensitivity
+- Uncertainty set justification
+- Dependence assumptions in reliability models
+- Common-cause failure identification
+- Reliability extrapolation under censoring
+- Model uncertainty in rare-event estimates
+- Sensitivity of expected loss to tail behavior
+- Robustness of decision to risk estimates
+- Separation of likelihood and consequence uncertainty
+
+**Research question:** Which dependencies, tail assumptions and loss model support the risk estimate?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://doi.org/10.6028/NIST.AMS.100-85). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
+
 ## 27. Formal Causality and Explanation Foundations
 
 - Philosophy of Causality
@@ -1177,6 +1612,24 @@ The philosophy and mathematics of measurement are established areas of research 
 - Explanation Adequacy
 - Explanation Limitations
 - Limits of Formal Causal Inference
+
+### 27.A — Causal identification and explanation
+
+- Observational versus interventional distributions
+- Counterfactual estimand definition
+- Causal sufficiency assumptions
+- Exchangeability positivity and consistency audit
+- Graphical adjustment criterion validity
+- Collider adjustment bias
+- Transportability assumptions
+- Sensitivity to unmeasured confounding
+- Structural versus statistical model equivalence
+- Causal discovery equivalence classes
+- Mechanistic explanation versus predictive fit
+
+**Research question:** Can the specified causal effect be identified from these data under the stated assumptions?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://doi.org/10.1080/10408444.2025.2611827). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
 
 ## 28. Formal Verification, Validation and Assurance Foundations
 
@@ -1251,6 +1704,27 @@ The philosophy and mathematics of measurement are established areas of research 
 
 The last distinction is especially important: a formal proof may establish that a system satisfies its specification without establishing that the specification adequately represents real-world requirements.
 
+### 28.A — Assurance and independent checking
+
+- Specification adequacy review
+- Vacuity detection in temporal verification
+- Assume-guarantee compatibility
+- Abstraction soundness
+- Refinement proof obligations
+- Bounded checking versus unbounded proof
+- Independent certificate checking
+- Trusted computing base inventory
+- Counterexample validity assessment
+- Proof-to-implementation correspondence
+- Coverage of verification conditions
+- Assurance evidence limitations
+- Negative controls for verification tools
+- Mutation of specifications to test meaningfulness
+
+**Research question:** Does a verification pass demonstrate the intended property or merely satisfy an incomplete or vacuous specification?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://research.ibm.com/publications/before-and-after-vacuity). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
+
 ## 29. Foundations of Formal Research Methodology
 
 - Methodology of Mathematics
@@ -1291,6 +1765,24 @@ The last distinction is especially important: a formal proof may establish that 
 - Research Method Limitations
 - Methodological Pluralism
 - Interdisciplinary Formal Methodologies
+
+### 29.A — Formal research protocol design
+
+- Theorem hypothesis inventory
+- Conjecture falsification strategy
+- Proof search stopping conditions
+- Counterexample search domain
+- Predeclared computational comparison metric
+- Independent derivation of expected results
+- Research artifact version pinning
+- Proof and experiment separation
+- Reproducible numerical configuration
+- Sensitivity to proof assistant version
+- Distinguishing failed search from impossibility
+
+**Research question:** Which method can resolve the question, and what constitutes a negative or inconclusive result?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://plato.stanford.edu/entries/mathematical-practice/). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
 
 ## 30. Metascience of Formal Sciences
 
@@ -1336,6 +1828,25 @@ The last distinction is especially important: a formal proof may establish that 
 - Research Software Preservation
 
 Metascience is itself an established interdisciplinary area. The Center for Open Science and ACM's computational artifact evaluation practices provide concrete examples of methodological research into research credibility and reproducibility. [Center for Open Science — Metascience](https://www.cos.io/communities/metascience) · [ACM — Computational Artifact Evaluation](https://sigsim.acm.org/conf/pads/2026/blog/artifact-evaluation/)
+
+### 30.A — Metascience and evidence lineage
+
+- Reproducibility of mechanized proofs
+- Independent reimplementation of computational results
+- Artifact availability versus evaluated functionality
+- Result reproduction versus independent replication
+- Versioned dependencies of formal artifacts
+- Negative results and publication selection
+- Error correction lineage
+- Retraction and correction impact mapping
+- Benchmark selection effects
+- Bibliographic coverage and citation bias
+- Evidence of proof-checker disagreement
+- Reuse limitations of research artifacts
+
+**Research question:** Can an independent investigator reproduce or challenge the result using identified artifacts and assumptions?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://sigsim.acm.org/conf/pads/2023/blog/artifact-evaluation/). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
 
 ## 31. Philosophy of Formal Sciences
 
@@ -1405,6 +1916,23 @@ Metascience is itself an established interdisciplinary area. The Center for Open
 - Philosophy of Formal Scientific Methodology
 - Metaphilosophy of Formal Inquiry
 
+### 31.A — Philosophical boundary questions
+
+- Mathematical explanation versus derivation
+- Role of diagrams in proof practice
+- Idealization and abstraction in mathematical representation
+- Ontology commitment versus formal quantification
+- Proof understanding versus proof acceptance
+- Pluralism about mathematical foundations
+- Normativity of formal inference rules
+- Epistemic dependence on computational tools
+- Social organization of mathematical knowledge
+- Non-deductive exploration versus deductive justification
+
+**Research question:** What philosophical claim is being made, and how does it differ from a theorem of a formal system?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://plato.stanford.edu/entries/mathematical-practice/). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
+
 ## 32. History, Culture and Development of Formal Knowledge
 
 - History of Mathematics
@@ -1445,6 +1973,23 @@ Metascience is itself an established interdisciplinary area. The Center for Open
 
 These subjects are interdisciplinary connections to history, philosophy, anthropology and education rather than exclusively formal disciplines.
 
+### 32.A — Historical research methodology
+
+- Primary source edition identification
+- Historical notation translation
+- Contextual interpretation of proof conventions
+- Independent transmission versus shared origin hypotheses
+- Distinction between modern reconstruction and historical practice
+- Attribution uncertainty in mathematical history
+- Chronological dependency of mathematical concepts
+- Historical comparison across languages and traditions
+- Archival evidence quality
+- History of machine-assisted mathematical proof
+
+**Research question:** What source supports the attribution, date or interpretation, and what remains uncertain?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://plato.stanford.edu/entries/mathematical-practice/). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
+
 ## 33. Ethics and Responsible Use of Formal Sciences
 
 *An interdisciplinary division examining the value judgments, assumptions and consequences associated with formal representations and their application.*
@@ -1481,6 +2026,23 @@ These subjects are interdisciplinary connections to history, philosophy, anthrop
 - Relationship Between Mathematical Correctness and Ethical Justification
 
 Mathematical validity alone cannot establish moral or ethical correctness. This distinction warrants explicit research when formal sciences are applied to human affairs.
+
+### 33.A — Responsible formal research
+
+- Normative assumptions in objective functions
+- Distribution of error and harm across groups
+- Limitations of fairness formalizations
+- Privacy implications of public research artifacts
+- Responsible disclosure of sensitive research data
+- Reproducibility versus confidentiality trade-offs
+- Conflicts of interest in benchmark evaluation
+- Transparency about mathematical uncertainty
+- Distinguishing proof of a model property from ethical justification
+- Accessibility of mathematical research materials
+
+**Research question:** Who is affected by the chosen formalization, what values are embedded, and which issues require nonmathematical judgment?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://www.nist.gov/itl/ai-risk-management-framework). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
 
 ## 34. Fundamental Limits, Paradoxes and Open Problems
 
@@ -1556,6 +2118,23 @@ Mathematical validity alone cannot establish moral or ethical correctness. This 
 
 Gödel's incompleteness theorems and Tarski's undefinability theorem are particularly important to this Tablet. Their implications must, however, be stated within the precise conditions of the relevant theorems rather than generalized to every possible formal system. [Stanford Encyclopedia — Gödel's Incompleteness Theorems](https://plato.stanford.edu/entries/goedel-incompleteness/)
 
+### 34.A — Limit theorem interpretation
+
+- Provability relative to effective axiomatization
+- Truth in an intended model versus derivability
+- Completeness of a calculus versus completeness of a theory
+- Relative consistency not absolute consistency
+- Decidability versus feasible computation
+- Conditional hardness not unconditional impossibility
+- Independence versus falsehood
+- Nonconstructive existence versus effective extraction
+- Limits of finite counterexample searches
+- Open problem status verification
+
+**Research question:** What is the exact scope of the limit result, and which stronger conclusion does it not imply?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://plato.stanford.edu/entries/proof-theory/index.html). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
+
 ## 35. Integration and Comparative Formal Sciences
 
 This final division examines relationships between formal disciplines without presupposing that all formal knowledge can be reduced to a single system.
@@ -1598,6 +2177,23 @@ This final division examines relationships between formal disciplines without pr
 - Relationships Between Games and Collective Decisions
 - Relationships Between Formal Models and Empirical Reality
 - Limits of Formal Unification
+
+### 35.A — Comparative foundation methods
+
+- Expressivity-preserving translations
+- Consequence-preserving versus consequence-reflecting translations
+- Bi-interpretability of theories
+- Conservative embeddings between calculi
+- Semantic correspondence theorems
+- Common benchmark specification across frameworks
+- Comparable resource accounting across proof systems
+- Translation-induced information loss
+- Consistency of shared assumptions in combined models
+- Comparative evidence quality assessment
+
+**Research question:** What invariant, interpretation or common test permits the two frameworks to be compared?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://mathscinet.ams.org/mathscinet/msc/msc2020.html?t=03-XX). The listed questions are an editorial research synthesis; the anchor is not a proof of every entry.
 
 ## Domain crosswalk and examples
 
@@ -1892,3 +2488,68 @@ Classical first-order logic has a sound and semantically complete calculus. A co
 - The hierarchy covers major areas and representative subtopics. Some areas appear in both Tablets because they can support either object-level or meta-level inquiry.
 - The public references include original papers, standards, lecture notes and author-maintained books or documentation. Some legacy publisher links provide bibliographic access with restricted full text.
 - Technical statements are summaries. Consult the cited works for definitions, complete hypotheses, variants and proofs. The global history prompts identify avenues for study. The cited historical sources concentrate on selected modern foundational programs.
+
+## Supplementary classification review and expanded Tablet 01 alignment — 30 November 2026
+
+### Scope and provenance
+
+The existing Meta Formal Sciences document and its public counterpart in the shared human-knowledge collection are the baseline for this extension. The original research entries, section order, explanatory text and reference register are retained. Sections 2–35 now include targeted meta-level subdivisions concerned with assumptions, adequacy, preservation, comparison, validity and evidence. These are additional research questions and concepts, not a replacement classification or an assertion that all are distinct academic disciplines.
+
+The expanded Tablet 01 has 1,830 enumerated bullet occurrences. Its original 18 principal divisions remain unchanged. The existing 20-row crosswalk in section 36 includes those 18 divisions plus two cross-cutting groupings. The following supplemental crosswalk traces representative newly expanded subjects to the meta-level question; it does not assert an item-by-item mapping of all 1,830 entries.
+
+| Tablet 01 division | Representative expanded subject | Meta-level investigation |
+| --- | --- | --- |
+| Logic and formal reasoning | Natural deduction, sequent calculus, interpolation | §§3–4: calculus soundness, admissible rules, proof dependencies |
+| Mathematics | Schemes, Sobolev spaces, numerical methods | §§2, 5–7, 16: hypotheses, foundational interpretation, numerical error |
+| Probability | Conditional expectation, filtrations, stochastic processes | §11: measure existence, model choice, null-event conditioning |
+| Statistics | Estimating equations, causal methods, conformal prediction | §§12, 27: identifiability, coverage and exchangeability |
+| Theoretical computer science | Machine models, reductions, type soundness | §§8–10: effectivity, resource assumptions, proof obligations |
+| Information theory | Data processing, coding theorems | §13: operational meaning, assumptions and converse bounds |
+| Systems | Interconnection stability, identifiability | §17: compositional guarantees and boundary dependence |
+| Cybernetics and control | Kalman filtering, constrained control | §18: estimator model assumptions and feasibility |
+| Complexity | Circuit bounds, chaos measures | §§10, 19: computational model and distinct notions of complexity |
+| Decision | Preference axioms, regret | §20: utility representation, value assumptions |
+| Game theory | Equilibrium refinements, matching | §21: existence and information structure |
+| Operations research | Duality, conic programming, robust optimization | §22: qualification, optimality certificates, uncertainty sets |
+| Networks | Graph Laplacians, community detection | §19: graph representation, null models and sampling |
+| Modeling and simulation | Manufactured solutions, convergence studies | §§16, 28–29: verification versus validation and reproducible studies |
+| AI foundations | Learning bounds, distribution shift | §23: assumptions, evaluation and context-specific validity |
+| Measurement | Scale transformations, uncertainty budgets | §24: measurement meaning, traceability and uncertainty |
+| Representation | Ontology entailment, grammar and schemas | §§9, 15: semantics, logical consequence and representational fidelity |
+| Cryptography and coding | Security definitions, error-correcting codes | §§13, 25: error model versus adversarial model, proof and implementation distinctions |
+
+### Representative research references and verification decisions
+
+| Source | What is supported | Boundary |
+| --- | --- | --- |
+| [MSC2020 03](https://mathscinet.ams.org/mathscinet/msc/msc2020.html?t=03-XX) | Established literature categories for logic and foundations | Does not recognize this whole editorial umbrella as a single discipline |
+| [SEP: Proof Theory](https://plato.stanford.edu/entries/proof-theory/index.html) | Methods for investigating proof systems | A particular theorem requires exact hypotheses and calculus |
+| [Lean proof validation](https://lean-lang.org/doc/reference/latest/ValidatingProofs/) and [axioms](https://lean-lang.org/doc/reference/latest/Axioms/) | Checking proof terms, dependency and trust distinctions | Kernel acceptance alone does not ensure the informal problem was faithfully formalized |
+| [SEP: Church–Turing Thesis](https://plato.stanford.edu/archives/Win2023/entries/church-turing/) | Distinguishes effective procedure and its mathematical formalization | Not an assertion of unlimited physical computing or universal efficient simulation |
+| [SEP: Philosophy of Statistics](https://plato.stanford.edu/archives/sum2026/entries/statistics/) | Alternative interpretations of statistical evidence | No universal inference rule is selected for every problem |
+| [W3C OWL 2 Direct Semantics](https://www.w3.org/TR/owl2-direct-semantics/) | A precise model-theoretic semantics and inference problems | Ontology consistency is not validation of all real-world facts |
+| [Boyd and Vandenberghe, Convex Optimization](https://stanford.edu/~boyd/cvxbook/) | Optimization formulations, duality and optimality theory | Guarantees depend on the specified problem class and hypotheses |
+| [NIST AMS 100-85](https://doi.org/10.6028/NIST.AMS.100-85) | Risk-proportionate modeling credibility and measurement uncertainty | A risk-based assessment does not prove correctness of every model |
+| [BIPM JCGM publications](https://www.bipm.org/en/committees/jc/jcgm/publications/) | Measurement vocabulary and uncertainty evaluation | Measurement uncertainty is not identical to error or model discrepancy |
+| [NIST SP 800-226](https://csrc.nist.gov/pubs/sp/800/226/final) | Evaluation of differential privacy guarantees | The privacy unit, assumptions and implementation determine the effective guarantee |
+| [Causal inference review](https://doi.org/10.1080/10408444.2025.2611827) | Distinguishes estimands, identification and estimation across frameworks | Causal validity depends on assumptions not always testable from observations |
+| [Before and after vacuity](https://research.ibm.com/publications/before-and-after-vacuity) | Meaningless verification passes can arise under vacuous specifications | A vacuity check does not substitute for full specification validation |
+| [ACM SIGSIM artifact evaluation](https://sigsim.acm.org/conf/pads/2023/blog/artifact-evaluation/) | Research artifacts can be evaluated separately from publications | The cited venue policy is not a universal certification scheme |
+| [SEP: Mathematical Practice](https://plato.stanford.edu/entries/mathematical-practice/) | Questions about actual mathematical reasoning and practice | Philosophical analysis and historical claims are not automatically formal theorems |
+
+### Worked meta-level demonstrations
+
+1. **Soundness and a false converse.** In classical logic P and P→Q entail Q. The valuation P=false, Q=true refutes the converse inference from Q to P. At the meta-level, soundness relates every derivable conclusion in a specified calculus to its semantics, not merely this example.
+2. **Axiom dependency.** In a propositional calculus, a theorem obtained from the premise P using conjunction introduction may depend on P. A valid proof of P∧P from P is not an unconditional proof of P∧P. Record the premises, calculus and any extra axioms.
+3. **Vacuous verification.** The property “whenever a request is accepted, it receives a response” holds on a trace with no accepted requests. An independent reachability or coverage condition is needed to examine the behavior the property was intended to constrain.
+4. **Statistical identification.** Two observational models can imply the same joint distribution of X and Y while assigning different causal directions. Equal observational fit cannot alone identify the effect of intervening on X. Additional structural assumptions or suitable experimental evidence are needed.
+5. **Optimization certificates.** For maximizing x over 0≤x≤5, x=5 is feasible and the constraint gives a global upper bound of 5. Together they certify optimality. A numerical candidate x=4.999 alone is not a certificate of exact optimality.
+6. **Measurement meaning.** For readings in Celsius, 20 is not twice as hot as 10 in the ratio-scale sense: converting to Kelvin changes the ratio. A temperature difference of 10 degrees Celsius corresponds to a difference of 10 kelvin. The valid numerical operation depends on the scale.
+7. **Privacy composition.** For two mechanisms each satisfying pure ε-differential privacy with ε=0.5 under the same neighboring relation, basic sequential composition gives an upper bound ε=1.0 for their joint release. This mathematical bound requires the individual guarantees; it does not establish that either implementation satisfies them.
+8. **Proof trust.** A formal proof checker establishes derivability of its encoded theorem under its accepted assumptions. A separate comparison between the theorem statement and intended informal claim is required. This distinction also applies when a formally verified algorithm implements the wrong specification.
+
+### Follow-on research protocol
+
+For each meta-level entry, identify (a) the object-level subject or artifact, (b) the metatheoretic question, (c) the language, semantics, assumptions and interpretation, (d) the comparison baseline or alternative, (e) the guarantee, evidence and counterexample conditions, (f) the applicable verification or review method, and (g) the limits on generalization. Record whether the conclusion is a theorem, a conditional result, a philosophical argument, an empirical finding or an unresolved research question.
+
+Do not treat exact text matching as semantic deduplication. Similar concepts may have different technical meanings in different divisions. The public references were checked at the disciplinary or selected-method level; detailed item-by-item validation and a complete atomic crosswalk are future research requirements, not completed results.
