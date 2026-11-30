@@ -110,6 +110,34 @@ That distinction is fundamental: **integration does not necessarily require unif
 
 **Reference anchor:** [Relevant disciplinary or methodological source](https://arxiv.org/abs/1803.05316). This is a division-level reference, not individual certification of all listed entries.
 
+### 1.B — Specialist coverage expansion: Local-to-global structural mathematics
+
+#### Gluing and descent
+
+- Compatible families of local sections
+- Sheaf gluing axiom
+- Uniqueness of glued sections
+- Presheaf restriction maps
+- Sheafification
+- Descent data and cocycle conditions
+- Effective descent
+- Obstructions to global sections
+
+#### Structural reconstruction
+
+- Nerve constructions for covers
+- Local isomorphism versus global isomorphism
+- Gluing along common subobjects
+- Amalgamated free products
+- Fiber products of algebraic structures
+- Gluing of schemes along open subschemes
+- Mayer–Vietoris sequences
+- Excision in homology
+
+**Research question:** How can compatible local information determine a global object, and when do obstructions prevent reconstruction?
+
+**Research anchor:** [Specialist reference](https://arxiv.org/abs/1803.05316). Other entries in this subdivision are candidate research topics for further specialist validation, not individually verified claims.
+
 ## Division 2 — Category Theory and Higher Category Theory
 
 ### 2.1 General Category Theory
@@ -189,6 +217,52 @@ Category theory is one of the strongest mathematical foundations for Super Forma
 
 **Reference anchor:** [Relevant disciplinary or methodological source](https://arxiv.org/abs/1803.05316). This is a division-level reference, not individual certification of all listed entries.
 
+### 2.B — Specialist coverage expansion: Categorical machinery for integration
+
+#### Double and higher categorical methods
+
+- Pseudo double categories
+- Vertical and horizontal morphisms
+- Interchange law for double categories
+- Companions and conjoints
+- Double categorical equipments
+- Lax double functors
+- Pseudofunctors
+- Pseudonatural transformations
+- Modifications between pseudonatural transformations
+- Bicategorical coherence
+
+#### Change of base and factorization
+
+- Grothendieck construction
+- Cartesian and cocartesian morphisms
+- Fibrations and opfibrations
+- Beck–Chevalley conditions
+- Change-of-base functors
+- Adjoint triples
+- Orthogonal factorization systems
+- Eilenberg–Moore categories
+- Kleisli categories
+- Monad morphisms
+- Distributive laws for combined effects
+
+#### Diagrammatic methods
+
+- Ends and coends
+- Dinatural transformations
+- Weighted limits
+- Weighted colimits
+- Lax colimits
+- Comma categories
+- Localization of categories
+- Universal properties of localization
+- Adhesive categories
+- Van Kampen squares
+
+**Research question:** Which change-of-base or coherence theorem licenses a particular translation or composite?
+
+**Research anchor:** [Specialist reference](https://link.springer.com/article/10.1007/s10485-024-09775-y). Other entries in this subdivision are candidate research topics for further specialist validation, not individually verified claims.
+
 ## Division 3 — Universal Algebra and Generalized Algebraic Theories
 
 - Universal Algebra
@@ -245,6 +319,37 @@ A published example is Soichiro Fujii's *A Unified Framework for Notions of Alge
 **Research question:** Do shared operations and equations remain compatible after theories are combined?
 
 **Reference anchor:** [Relevant disciplinary or methodological source](https://mathscinet.ams.org/mathscinet/msc/msc2020.html?t=03-XX). This is a division-level reference, not individual certification of all listed entries.
+
+### 3.B — Specialist coverage expansion: Algebraic combination and rewriting
+
+#### Algebraic structure combinations
+
+- Birkhoff variety theorem
+- Congruence lattices of algebras
+- Mal'cev conditions
+- Amalgamation property for varieties
+- Algebraic coproducts
+- Term equivalence of varieties
+- Interpretability of varieties
+- Tensor products of Lawvere theories
+- Commuting algebraic effects
+
+#### Graph rewriting and gluing
+
+- Double-pushout rewriting
+- Single-pushout rewriting
+- Pushout complements
+- Dangling condition in graph rewriting
+- Identification condition in graph rewriting
+- Critical pair analysis of graph rules
+- Concurrency theorem for graph rewriting
+- Confluence of graph transformation systems
+- Typed graph grammars
+- Attributed graph transformation
+
+**Research question:** When do combinations of signatures or rewrite rules have compatible semantics and independent transformations?
+
+**Research anchor:** [Specialist reference](https://arxiv.org/abs/2302.05575). Other entries in this subdivision are candidate research topics for further specialist validation, not individually verified claims.
 
 ## Division 4 — Universal Logic and Logical Integration
 
@@ -627,6 +732,38 @@ Applied category theory provides a substantial research foundation for this divi
 
 **Reference anchor:** [Relevant disciplinary or methodological source](https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/lecture-videos-and-readings/chapter-6-circuits-hypergraph-categories-and-operads/). This is a division-level reference, not individual certification of all listed entries.
 
+### 10.B — Specialist coverage expansion: Compositional open-process models
+
+#### Diagram semantics
+
+- Free symmetric monoidal categories generated by signatures
+- String-diagram coherence
+- Special commutative Frobenius algebras
+- Spider normal forms for Frobenius diagrams
+- Cospan versus corelation semantics
+- Corelation composition
+- Operad algebras for interconnected systems
+- Lax monoidal decoration functors
+- Functorial black-boxing
+- Behavioral relations on boundaries
+
+#### Concrete network interpretations
+
+- Open electrical circuit semantics
+- Dirichlet forms for resistive networks
+- Steady-state current–potential relations
+- Open reaction network stoichiometric interfaces
+- Mass-action semantics of open reaction networks
+- Open stochastic transition networks
+- Boundary fluxes in open Markov processes
+- Petri net interface marking compatibility
+- Compositional reachability relations
+- Resource-flow conservation under gluing
+
+**Research question:** Which concrete process semantics is functorial for the chosen interface composition?
+
+**Research anchor:** [Specialist reference](https://arxiv.org/abs/1803.05316). Other entries in this subdivision are candidate research topics for further specialist validation, not individually verified claims.
+
 ## Division 11 — Multilevel, Multiscale and Hierarchical Formal Sciences
 
 - Multilevel Mathematics
@@ -782,6 +919,37 @@ The University of California, Berkeley's Ptolemy II research provides a practica
 
 **Reference anchor:** [Relevant disciplinary or methodological source](https://mathscinet.ams.org/mathscinet/msc/msc2020.html?t=03-XX). This is a division-level reference, not individual certification of all listed entries.
 
+### 13.B — Specialist coverage expansion: Compositional algorithms and structured decomposition
+
+#### Decomposition algorithms
+
+- Tree decompositions
+- Treewidth-parameterized dynamic programming
+- Nice tree decompositions
+- Separator-based dynamic programming
+- Boundary state compression
+- Bag introduce and forget operations
+- Join operations in tree-decomposition algorithms
+- Structured decompositions of objects
+- Decomposition shape complexity
+- Feedback vertex number of decomposition shapes
+
+#### Sheaf-based algorithms
+
+- Grothendieck topologies induced by structured decompositions
+- C-set categories as categories of data
+- Sheaf-valued decision problems
+- Compatibility of partial solutions on overlaps
+- Gluing local solution spaces
+- Bounded-width algorithmic guarantees
+- Size of intermediate boundary tables
+- Parameterized complexity of decomposition interfaces
+- Compositional algorithm implementation benchmarks
+
+**Research question:** Can a global decision problem be reduced to compatible local decisions, and what width or interface assumptions determine cost?
+
+**Research anchor:** [Specialist reference](https://arxiv.org/abs/2302.05575). Other entries in this subdivision are candidate research topics for further specialist validation, not individually verified claims.
+
 ## Division 14 — Integrated Probability, Statistics and Uncertainty
 
 ### 14.1 Probability Integration
@@ -858,6 +1026,40 @@ Tobias Fritz's research on Markov categories illustrates how category theory can
 
 **Reference anchor:** [Relevant disciplinary or methodological source](https://arxiv.org/abs/1803.05316). This is a division-level reference, not individual certification of all listed entries.
 
+### 14.B — Specialist coverage expansion: Categorical probability and multifidelity inference
+
+#### Markov categorical methods
+
+- Copy and discard operations in Markov categories
+- Deterministic morphisms in Markov categories
+- Conditional products in Markov categories
+- Almost-sure equality of morphisms
+- Categorical disintegration
+- Categorical conditional independence
+- Categorical sufficient statistics
+- Categorical Fisher–Neyman factorization
+- Categorical Basu theorem
+- Bayesian inversion of Markov kernels
+- Bayesian network string diagrams
+- Markov categories of standard Borel spaces
+
+#### Multifidelity estimators
+
+- Multifidelity control variates
+- Optimal model sample allocation
+- Paired low- and high-fidelity samples
+- Multilevel Monte Carlo telescoping estimators
+- Multifidelity Monte Carlo variance reduction
+- Cost-correlation trade-offs in multifidelity sampling
+- Bias preservation relative to a reference model
+- Adaptive selection of fidelity levels
+- Error and cost allocation across model levels
+- Multifidelity estimators under mismatched input representations
+
+**Research question:** When do compositional probability operations exist, and how can cheaper related models improve estimation without misrepresenting reference-model bias?
+
+**Research anchor:** [Specialist reference](https://arxiv.org/abs/1908.07021). Other entries in this subdivision are candidate research topics for further specialist validation, not individually verified claims.
+
 ## Division 15 — Integrated Information and Knowledge Sciences
 
 - Information Integration
@@ -912,6 +1114,40 @@ The Modular Mathematical Theories (MMT) framework is a relevant research example
 **Research question:** What information is gained, duplicated or lost when representations are combined?
 
 **Reference anchor:** [Relevant disciplinary or methodological source](https://www.itsoc.org/). This is a division-level reference, not individual certification of all listed entries.
+
+### 15.B — Specialist coverage expansion: Data migration and knowledge integration
+
+#### Functorial data migration
+
+- Database schemas as categories
+- Database instances as set-valued functors
+- Path equations as schema constraints
+- Pullback data migration functors
+- Left pushforward data migration
+- Right pushforward data migration
+- Adjoint data migration triples
+- Schema mapping composition
+- Instance migration along schema functors
+- Functorial query semantics
+- Algebraic database schemas
+- Proarrow equipments for database integration
+- Bimodule composition for database queries
+- Collage constructions for data migration
+
+#### Integration provenance
+
+- Provenance semirings
+- Why-provenance
+- Where-provenance
+- How-provenance
+- Provenance under joins
+- Provenance under projection
+- Mapping provenance propagation
+- Distinction between lineage and justification
+
+**Research question:** How do schema changes transform instances and constraints, and what can be traced through a composed query?
+
+**Research anchor:** [Specialist reference](https://www.tac.mta.ca/tac/volumes/32/16/32-16abs.html). Other entries in this subdivision are candidate research topics for further specialist validation, not individually verified claims.
 
 ## Division 16 — Integrated Ontology, Semantics and Classification Sciences
 
@@ -992,6 +1228,39 @@ W3C's formal semantics for OWL and OMG's DOL specification provide established t
 **Research question:** Can the merged representation answer its intended questions without unintended entailments?
 
 **Reference anchor:** [Relevant disciplinary or methodological source](https://www.w3.org/TR/owl2-direct-semantics/). This is a division-level reference, not individual certification of all listed entries.
+
+### 16.B — Specialist coverage expansion: Concrete semantic mapping and validation
+
+#### Relational-to-RDF mapping
+
+- Logical tables in R2RML
+- Triples maps
+- Subject maps
+- Predicate-object maps
+- Referencing object maps
+- Join conditions in relational-to-RDF mappings
+- Graph maps in R2RML
+- Term map typing
+- IRI template construction
+- Blank-node identity scope
+- Direct mapping versus customized mapping
+
+#### Validation across mapped graphs
+
+- SHACL node shapes
+- SHACL property shapes
+- Focus nodes and targets
+- SHACL property paths
+- Shape conformance reports
+- Closed shapes versus open-world entailment
+- Cardinality constraints on mapped RDF data
+- Validation after mapping composition
+- Entailment regime selection during validation
+- Constraint preservation under schema migration
+
+**Research question:** Does a mapping construct the intended target data and satisfy declared constraints, independently of semantic entailment?
+
+**Research anchor:** [Specialist reference](https://www.w3.org/TR/r2rml/). Other entries in this subdivision are candidate research topics for further specialist validation, not individually verified claims.
 
 ## Division 17 — Integrated Systems, Cybernetics and Control Sciences
 
@@ -1176,6 +1445,42 @@ FMI and SSP are concrete published standards supporting the exchange and combina
 
 **Reference anchor:** [Relevant disciplinary or methodological source](https://fmi-standard.org/docs/3.0.2/). This is a division-level reference, not individual certification of all listed entries.
 
+### 19.B — Specialist coverage expansion: Co-simulation execution and numerical coupling
+
+#### Execution modes and clocks
+
+- FMI Model Exchange integration mode
+- FMI Co-Simulation integration mode
+- FMI Scheduled Execution integration mode
+- FMU capability flags
+- Communication points and internal solver steps
+- Variable communication step size
+- Communication-step rejection and retry
+- Intermediate Update Mode
+- Early return from co-simulation steps
+- Event Mode coordination
+- Clock activation and partition scheduling
+- Consistent initialization of algebraic loops
+
+#### Numerical interface techniques
+
+- Input extrapolation across communication steps
+- Input interpolation between communication points
+- Jacobi-style parallel coupling
+- Gauss–Seidel sequential coupling
+- Waveform relaxation methods
+- Rollback and state restoration for iterative coupling
+- Directional derivatives at model interfaces
+- Adjoint derivatives for coupled model sensitivities
+- Communication-step convergence tests
+- Residual-based coupling error monitoring
+- Energy residuals at power interfaces
+- Comparison against monolithic reference integration
+
+**Research question:** Which supported interface capabilities and coupling algorithms are required to control numerical error and event timing?
+
+**Research anchor:** [Specialist reference](https://fmi-standard.org/docs/3.0.2/). Other entries in this subdivision are candidate research topics for further specialist validation, not individually verified claims.
+
 ## Division 20 — Integrated Decision, Game and Collective Choice Sciences
 
 ### 20.1 Integrated Decision Sciences
@@ -1242,6 +1547,38 @@ Compositional game theory is an especially strong example of the proposed Super 
 
 **Reference anchor:** [Relevant disciplinary or methodological source](https://www.informs.org/). This is a division-level reference, not individual certification of all listed entries.
 
+### 20.B — Specialist coverage expansion: Compositional game semantics
+
+#### Open game formalism
+
+- Open game interfaces of forward and backward values
+- Open game strategy sets
+- Play functions
+- Coplay functions
+- Context-dependent equilibrium functions
+- Continuation functions in open-game contexts
+- Coutility passed to environments
+- Best-response relations for open games
+- Identity open games
+- Sequential open-game composition
+- Monoidal parallel composition of open games
+- String diagrams for information flow in games
+
+#### Equilibrium and institutional composition
+
+- Equilibrium of sequentially composed open games
+- Equilibrium of simultaneously composed open games
+- Off-equilibrium best responses
+- Contextual equivalence of games
+- Compositional representation of normal-form games
+- Compositional representation of sequential-move games
+- Interface-level incentives in institutional game models
+- Comparison of game composition with centralized welfare maximization
+
+**Research question:** What information and payoff continuations pass through an open game, and when does a composition reproduce the intended strategic model?
+
+**Research anchor:** [Specialist reference](https://arxiv.org/abs/1603.04641). Other entries in this subdivision are candidate research topics for further specialist validation, not individually verified claims.
+
 ## Division 21 — Integrated Optimization and Operations Research
 
 - Multidisciplinary Design Optimization
@@ -1302,6 +1639,35 @@ Multifidelity optimization is already an established area of research, combining
 **Research question:** Does solving coordinated subproblems yield a feasible and optimal solution to the declared joint problem?
 
 **Reference anchor:** [Relevant disciplinary or methodological source](https://stanford.edu/~boyd/cvxbook/). This is a division-level reference, not individual certification of all listed entries.
+
+### 21.B — Specialist coverage expansion: Multifidelity and decomposed optimization
+
+#### Coupled mathematical programming
+
+- Schur complement elimination in coupled linear systems
+- Master problem and subproblem consistency
+- Feasibility cuts versus optimality cuts
+- Pricing subproblems in column generation
+- Coupling-variable consensus residuals
+- Primal and dual residuals in ADMM
+- Block separability of objectives
+- Strong convexity conditions for convergence rates
+- Asynchronous update assumptions in distributed optimization
+
+#### Surrogate-assisted integration
+
+- Multifidelity trust-region optimization
+- Model management strategies for surrogate optimization
+- Accuracy requirements for local surrogate models
+- High-fidelity correction of surrogate optima
+- Adaptive fidelity selection under evaluation budgets
+- Surrogate bias versus search uncertainty
+- Sensitivity of optimizer to coupled model error
+- Independent feasibility checks at the reference fidelity
+
+**Research question:** Which conditions guarantee coordination, and how are inexpensive surrogate predictions reconciled with the original problem?
+
+**Research anchor:** [Specialist reference](https://epubs.siam.org/doi/10.1137/16M1082469). Other entries in this subdivision are candidate research topics for further specialist validation, not individually verified claims.
 
 ## Division 22 — Integrated Intelligence and Learning Sciences
 
@@ -1556,6 +1922,36 @@ This division investigates when causal explanations or models developed independ
 
 **Reference anchor:** [Relevant disciplinary or methodological source](https://csrc.nist.gov/pubs/sp/800/226/final). This is a division-level reference, not individual certification of all listed entries.
 
+### 25.B — Specialist coverage expansion: Composable risk and security research
+
+#### Privacy composition precision
+
+- Adaptive composition of private mechanisms
+- Privacy loss random variables
+- Post-processing invariance of differential privacy
+- Group privacy bounds
+- Approximate differential privacy delta accounting
+- Privacy amplification by subsampling assumptions
+- Individual versus event-level neighboring relations
+- Overlapping population accounting
+- Utility comparison at a common privacy guarantee
+
+#### Reliability integration
+
+- Minimal cut sets in combined fault trees
+- Minimal path sets for system success
+- Dependency effects in redundant components
+- Conditional failure probabilities across interfaces
+- Shared environmental failure factors
+- Series-system reliability under independence
+- Parallel-system reliability under independence
+- Reliability sensitivity to correlated failures
+- Distinguishing structural redundancy from independent redundancy
+
+**Research question:** What composition theorem or dependency model applies to the joint risk or privacy claim?
+
+**Research anchor:** [Specialist reference](https://csrc.nist.gov/pubs/sp/800/226/final). Other entries in this subdivision are candidate research topics for further specialist validation, not individually verified claims.
+
 ## Division 26 — Integrated Formal Verification, Validation and Assurance
 
 ### 26.1 Compositional Verification
@@ -1641,6 +2037,38 @@ NASA's CoCoSim research demonstrates contract-based compositional verification. 
 **Research question:** Does every assumption have a matching guarantee, and does the combined proof establish the intended system property?
 
 **Reference anchor:** [Relevant disciplinary or methodological source](https://www.sciencedirect.com/science/article/pii/S0167642314000057). This is a division-level reference, not individual certification of all listed entries.
+
+### 26.B — Specialist coverage expansion: Compositional verification techniques
+
+#### Modular program reasoning
+
+- Frame rule of separation logic
+- Separating conjunction over disjoint resources
+- Ownership transfer specifications
+- Rely–guarantee interference relations
+- Stability of assertions under interference
+- Owicki–Gries interference freedom
+- Compositional loop invariants
+- Resource invariants for concurrent components
+- Behavioral subtyping contracts
+
+#### Interface and transition reasoning
+
+- Interface automaton input assumptions
+- Interface automaton output guarantees
+- Illegal states in interface composition
+- Alternating simulation refinement
+- Weakest sufficient environment assumptions
+- Automated assumption synthesis
+- Compositional minimization by behavioral equivalence
+- Counterexample-guided abstraction refinement
+- Compositional reachability certificates
+- Timed interface synchronization assumptions
+- Interference counterexamples in shared-state composition
+
+**Research question:** Which proof rule makes local assertions sufficient for the global claim, and what interference or interface assumptions can invalidate it?
+
+**Research anchor:** [Specialist reference](https://www.cambridge.org/core/journals/theory-and-practice-of-logic-programming/article/compositional-verification-in-rewriting-logic/BB7AC42A9DA43517A3D1C5BE0AE40F0C). Other entries in this subdivision are candidate research topics for further specialist validation, not individually verified claims.
 
 ## Division 27 — Formal Integration Languages, Standards and Infrastructure
 
@@ -2234,3 +2662,52 @@ For each integration entry, specify the components, their internal and external 
 Preserve the distinctions between Formal (object-level structures), Meta (foundations and validity), Super (integration), Hyper (higher-order or recursive structure), Ultra (scale and limits), Quantum (quantum-specific formalisms), Magic (fictional models), and Transformative (formal change). Cross-list only where the primary research question warrants it.
 
 No absolute completeness, semantic deduplication, universal unification or independent topic-level scientific certification is asserted. The new references were used at the division or selected-method level; several anchors are broad background references. The original source register and limitations remain applicable.
+
+## Second-pass specialist coverage audit — 30 November 2026
+
+### Method and findings
+
+The audit examined the current public Super Formal Sciences Tablet's 30 divisions, compared broad labels with representative specialist publications and standards, and extended areas where the earlier lists named an approach without sufficient detail about the mechanism of integration. This is a targeted coverage audit, not an exhaustive comparison with every mathematics or computing classification. The original 1,424 bullet occurrences and document lines are retained. Exact case-insensitive duplicate additions are excluded. Semantically related entries may remain intentionally cross-listed.
+
+| Audit finding | Disposition and remaining research |
+| --- | --- |
+| Divisions 1–3: local-to-global reconstruction, categorical change of base and algebraic combination were under-detailed | Added sheaf/descent, double categorical, algebraic and graph-rewriting subjects; specialist theorem hypotheses require separate review. |
+| Divisions 4–9: existing theory translations, institutions, foundational comparisons, HoTT and abstraction have representative coverage | Retain; deeper review of combinations of decision procedures, heterogeneous theories and proof transport remains useful. |
+| Division 10: open systems were named, but interface semantics and concrete process composition lacked depth | Added diagrammatic and open-process subjects; each semantics has its own conditions. |
+| Divisions 11–12: multiscale and computational integration have broad coverage | Retain; cross-reference specialist co-simulation and decomposition additions rather than replicate every algorithm or scaling subject. |
+| Division 13: dynamic programming over decompositions lacked its mathematical integration mechanism | Added width-sensitive, structured-decomposition and sheaf-based research topics. |
+| Divisions 14–16: probabilistic combination and knowledge integration lacked detailed operations | Added Markov categorical methods, multifidelity estimators, functorial migration and mapping/constraint semantics. |
+| Divisions 17–18: systems, control and networks contain interface, stability and coupling coverage | Retain; deeper formal assurance depends on model-specific assumptions. |
+| Divisions 19–21: simulation, games and optimization lacked execution-level and mathematical coordination details | Added FMI mode/clock details, coupling algorithms, open-game semantics and multifidelity optimization. |
+| Divisions 22–24: learning, measurement and causality have broad scope | Retain; further specialist evidence for multimodal generalization, measurement equivalence and causal transport remains open. |
+| Divisions 25–26: general privacy, reliability and assurance composition lacked specific reasoning tools | Added privacy accounting, dependency-aware reliability and compositional verification methods. |
+| Divisions 27–30: standards, philosophy, responsibility and limits already support the cross-cutting scope | Retain; the new audit supplies more concrete standards and negative cases without inflating these divisions. |
+
+The evidence basis is representative research and standards: [Fritz, categorical probability](https://arxiv.org/abs/1908.07021); [Fong and Spivak, Seven Sketches](https://arxiv.org/abs/1803.05316); [Althaus et al., compositional algorithms](https://arxiv.org/abs/2302.05575); [Algebraic Databases](https://www.tac.mta.ca/tac/volumes/32/16/32-16abs.html); [FMI 3.0.2](https://fmi-standard.org/docs/3.0.2/); [W3C R2RML](https://www.w3.org/TR/r2rml/); [W3C SHACL](https://www.w3.org/TR/shacl/); [Ghani et al., open games](https://arxiv.org/abs/1603.04641); [Peherstorfer et al., multifidelity survey](https://epubs.siam.org/doi/10.1137/16M1082469); [Compositional verification in rewriting logic](https://www.cambridge.org/core/journals/theory-and-practice-of-logic-programming/article/compositional-verification-in-rewriting-logic/BB7AC42A9DA43517A3D1C5BE0AE40F0C); [NIST SP 800-226](https://csrc.nist.gov/pubs/sp/800/226/final).
+
+### Selected evidence checks
+
+| Source | Verified contribution at source level | What is not established |
+| --- | --- | --- |
+| Althaus et al., Compositional Algorithms on Compositional Data | The paper studies sheaf-representable decision problems on structured decompositions, with a linear-time result under specified bounded-width and decomposition-shape conditions. | Arbitrary problems or decompositions need not admit that algorithmic guarantee. |
+| Generalized Multicategories: Change-of-Base, Embedding, and Descent (https://link.springer.com/article/10.1007/s10485-024-09775-y) | Treats change of base and descent using double categorical structures. | Not a general theorem that every foundational translation is reversible. |
+| Fritz, A Synthetic Approach to Markov Kernels | Develops categorical versions of conditioning, independence and sufficient statistics. | Existence of conditionals depends on the category and hypotheses. |
+| Algebraic Databases | Relates schemas, instances, migration functors and queries in a double categorical setting. | Not every legacy data mapping preserves every intended constraint. |
+| W3C R2RML and SHACL | Specify different operations: mapping relational data to RDF and validating RDF graphs against shapes. | A valid mapping is not by itself proof of graph conformance or real-world truth. |
+| FMI 3.0.2 | Specifies distinct execution modes, capability flags, event handling, communication points and intermediate-update mechanisms. | Conformance does not guarantee convergence of a chosen coupled numerical algorithm. |
+| Ghani et al., Compositional Game Theory | Constructs open games with sequential and monoidal composition and represents selected conventional games. | It does not imply unique equilibrium or aggregate welfare optimality for every composed game. |
+| Multifidelity survey | Studies using models of varying cost and fidelity for uncertainty propagation, inference and optimization. | Lower fidelity does not automatically reduce error or total cost. |
+| Compositional Verification in Rewriting Logic | Develops assume–guarantee reasoning in a specified rewriting-logic setting. | Other concurrency models require their own proof rules and assumptions. |
+
+### Worked specialist checks
+
+1. **Gluing local data:** Let functions on A={1,2} and B={2,3} assign different values at the common element 2. No single function on A∪B restricts to both. Agreement on the overlap is necessary; for functions on sets it is also sufficient.
+2. **Functorial migration:** Consider a schema with a function from Employee to Department. Mapping both entities into a target schema requires mapping this relationship to a compatible target path, not merely matching the words Employee and Department. A relation omitted by the translation cannot be recovered by naming equivalence alone.
+3. **Multilevel Monte Carlo:** For integrable random variables Y0,Y1,Y2, E[Y2]=E[Y0]+E[Y1−Y0]+E[Y2−Y1]. The telescoping identity is exact. Efficiency depends on variance, cost and coupling of level differences; it is not implied by the identity.
+4. **Co-simulation:** Two subsystems may each be integrated accurately in isolation, yet exchange stale values across a long communication step. Local solver tolerance is not a bound on the coupled solution error. Compare results at progressively smaller communication steps against an independently justified reference.
+5. **Reliability dependence:** Two redundant components each fail with probability 0.1. If failure events are independent, the probability that both fail is 0.01; if failures coincide perfectly, it is 0.1. Redundancy is not equivalent to independent redundancy.
+6. **Concurrent reasoning:** A component's assertion that x remains positive is not stable if another component can assign x=0. A rely–guarantee argument needs explicit interference constraints or a resource-ownership proof.
+
+### Audit disposition
+
+This second pass increases specialist depth without prescribing equal subject counts for different Tablets. The taxonomy remains proposed editorial research organization. Remaining work includes complete semantic deduplication, direct theorem-level source checks, formal subject definitions, and bounded reproducible demonstrations for additional integration methods. The audit does not establish completeness of any division, and it does not establish universal interoperability, stability, efficiency or correctness.
