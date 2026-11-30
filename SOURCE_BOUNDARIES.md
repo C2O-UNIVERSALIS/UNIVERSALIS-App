@@ -1,0 +1,3 @@
+# Source boundaries
+
+Master Private Source and C2O Private Source are restricted; UNIVERSALIS is the public edition. Preserve Human and applicable parent and ChildrenThread knowledge boundaries. Keep private-exclusive material, credentials, personal information and unapproved dependencies outside public repositories. Public material copied into private repositories retains its applicable license. Publish only reviewed, explicitly authorized material; do not automatically synchronize private research to public branches. Verify exact paths, changes, licenses, provenance and destination visibility before publication. Historical public copies cannot be assumed erased.

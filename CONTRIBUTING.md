@@ -1,0 +1,3 @@
+# Contributions
+
+Submit scoped changes for review. Identify authorship, provenance, third-party dependencies and applicable licenses. Confirm authority to contribute. Software intended for Apache-2.0 and original documentation intended for CC BY 4.0 require explicit license designation and appropriate contributor authorization before acceptance. No copyright assignment is implied by submission alone. Do not submit secrets, personal information or private-exclusive material. Review code and research separately. Contributor terms and maintainer review process require final confirmation before accepting contributions.

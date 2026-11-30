@@ -1,0 +1,3 @@
+# Rights and attribution
+
+Legal rights holder identity and chain of title: verification pending. Do not infer ownership from repository administration. Preserve applicable upstream attribution and notices; third-party license inventory and rights review remain pending. Literary references are research references only; no affiliation, endorsement, trademark clearance or adaptation rights are claimed. Apache license text source: https://github.com/spdx/license-list-data/blob/main/text/Apache-2.0.txt; official terms: https://www.apache.org/licenses/LICENSE-2.0. Documentation licensing terms: https://creativecommons.org/licenses/by/4.0/legalcode.
