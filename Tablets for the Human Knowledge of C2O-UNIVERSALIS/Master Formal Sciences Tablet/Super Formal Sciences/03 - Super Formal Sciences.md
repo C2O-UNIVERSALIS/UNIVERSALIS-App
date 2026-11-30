@@ -93,6 +93,23 @@ That distinction is fundamental: **integration does not necessarily require unif
 - Unification Through Common Mathematical Structures
 - Limits of Mathematical Unification
 
+### 1.A — Structural correspondences: expanded research subjects
+
+- Structure-preserving maps between algebraic models
+- Equivalence versus isomorphism of structures
+- Invariant-based comparison of representations
+- Universal-property characterization of shared constructions
+- Correspondence between syntactic and semantic structures
+- Compatibility of induced substructures
+- Transport of operations along bijections
+- Common generalizations with explicit specialization maps
+- Preservation of invariants under structural embeddings
+- Comparison of alternative universal constructions
+
+**Research question:** What structure is shared, and which properties survive each correspondence?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://arxiv.org/abs/1803.05316). This is a division-level reference, not individual certification of all listed entries.
+
 ## Division 2 — Category Theory and Higher Category Theory
 
 ### 2.1 General Category Theory
@@ -153,6 +170,25 @@ That distinction is fundamental: **integration does not necessarily require unif
 
 Category theory is one of the strongest mathematical foundations for Super Formal Sciences because it studies structures through their relationships and structure-preserving transformations. MSC2020 specifically recognizes monoidal categories, operads, higher categories and homotopical algebra.
 
+### 2.A — Categorical composition: expanded research subjects
+
+- Functoriality of compositional semantics
+- Coherence of monoidal associators
+- Naturality of comparison transformations
+- Adjunction units and counits
+- Equivalence of categories via quasi-inverses
+- Kan extensions of semantic functors
+- Profunctor composition by coends
+- Enriched compositional semantics
+- Symmetric monoidal functors
+- Commutative diagrams as compatibility conditions
+- Colimit-preserving translations
+- Pullback stability of interface maps
+
+**Research question:** Which universal properties and coherence conditions establish compatibility?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://arxiv.org/abs/1803.05316). This is a division-level reference, not individual certification of all listed entries.
+
 ## Division 3 — Universal Algebra and Generalized Algebraic Theories
 
 - Universal Algebra
@@ -191,6 +227,24 @@ Category theory is one of the strongest mathematical foundations for Super Forma
 - Unified Frameworks for Algebraic Theories
 
 A published example is Soichiro Fujii's *A Unified Framework for Notions of Algebraic Theory*, which develops common categorical machinery for multiple forms of algebraic theory.
+
+### 3.A — Algebraic integration: expanded research subjects
+
+- Equational theory morphisms
+- Multi-sorted algebraic signatures
+- Many-sorted term models
+- Free algebra constructions over shared signatures
+- Pushouts of algebraic theories
+- Congruence compatibility under amalgamation
+- Lawvere theory models
+- Algebraic effects and handlers
+- Distributive laws of monads
+- Combination of equational theories
+- Conservative algebraic extension
+
+**Research question:** Do shared operations and equations remain compatible after theories are combined?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://mathscinet.ams.org/mathscinet/msc/msc2020.html?t=03-XX). This is a division-level reference, not individual certification of all listed entries.
 
 ## Division 4 — Universal Logic and Logical Integration
 
@@ -231,6 +285,23 @@ A published example is Soichiro Fujii's *A Unified Framework for Notions of Alge
 
 Logical combination is an established research subject. Different combinations require different technical conditions, and not every integration method applies to every logical system.
 
+### 4.A — Logical integration: expanded research subjects
+
+- Combination of decision procedures
+- Nelson–Oppen combination hypotheses
+- Disjoint signatures and shared equality
+- Combined logical consequence relations
+- Interpolation across logical interfaces
+- Conservative logic embeddings
+- Expressivity comparison of logical fragments
+- Translation of countermodels
+- Preservation and reflection of entailment
+- Interaction axioms between modalities
+
+**Research question:** When does combining logic fragments preserve soundness, decidability or completeness?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://iep.utm.edu/insti-th/). This is a division-level reference, not individual certification of all listed entries.
+
 ## Division 5 — Institution Theory and Heterogeneous Formal Frameworks
 
 - Institution Theory
@@ -267,6 +338,23 @@ Logical combination is an established research subject. Different combinations r
 - Relationships Between Proof Theory and Model Theory
 
 Institution theory, developed by Joseph Goguen and Rod Burstall, is especially relevant because it abstracts the notion of a logical system while preserving formal relationships between syntax, models and satisfaction.
+
+### 5.A — Institutions and heterogeneous semantics: expanded research subjects
+
+- Signature category morphisms
+- Sentence translation along signature morphisms
+- Contravariant model reducts
+- Satisfaction invariance under signature change
+- Institution morphisms and comorphisms
+- Heterogeneous specification graphs
+- Institutional theory colimits
+- Amalgamation of compatible models
+- Conservativity of heterogeneous specifications
+- Translation of semantic obligations between institutions
+
+**Research question:** Can satisfaction be checked consistently before and after a signature translation?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://iep.utm.edu/insti-th/). This is a division-level reference, not individual certification of all listed entries.
 
 ## Division 6 — Integration of Mathematical Foundations
 
@@ -305,6 +393,23 @@ Institution theory, developed by Joseph Goguen and Rod Burstall, is especially r
 
 Research published in *Mathematical Structures in Computer Science* has explicitly examined how distinct foundations, including ZFC set theory, Isabelle/HOL and Mizar's foundation, can be represented and connected within a logical framework.
 
+### 6.A — Foundational interpretation: expanded research subjects
+
+- Interpretation of arithmetic in foundational theories
+- Set-theoretic interpretations of dependent types
+- Categorical semantics of constructive theories
+- Translation of classical proofs into constructive systems
+- Double-negation translations
+- Comparison of universe conventions
+- Relative consistency via interpretation
+- Conservativity across foundational extensions
+- Choice-sensitive translation of existence results
+- Axiom dependency accounting across foundations
+
+**Research question:** What additional assumptions does the receiving foundation require?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://homotopytypetheory.org/book/). This is a division-level reference, not individual certification of all listed entries.
+
 ## Division 7 — Homotopy Type Theory and Univalent Foundations
 
 - Homotopy Type Theory
@@ -334,6 +439,23 @@ Research published in *Mathematical Structures in Computer Science* has explicit
 - Integration of Logic, Geometry and Computation
 
 Homotopy type theory is a concrete example of research connecting mathematical foundations, topology, higher category theory and computation within a common formal setting.
+
+### 7.A — Univalent and homotopical integration: expanded research subjects
+
+- Transport along paths in dependent families
+- Equivalences of types and univalence
+- Homotopy-invariant constructions
+- Higher inductive type eliminators
+- Homotopy pullbacks
+- Homotopy pushouts
+- Truncation of homotopical information
+- Cubical interpretations of identity types
+- Coherence of dependent transport
+- Comparison of classical equality and homotopical identity
+
+**Research question:** Does a construction respect equivalences rather than merely a chosen presentation?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://homotopytypetheory.org/book/). This is a division-level reference, not individual certification of all listed entries.
 
 ## Division 8 — Intertheory Relations and Theory Integration
 
@@ -376,6 +498,23 @@ Homotopy type theory is a concrete example of research connecting mathematical f
 
 Scientific reduction and unity are active subjects of philosophical and methodological investigation. Their literature also supports pluralistic approaches when theories cannot be meaningfully reduced to one another.
 
+### 8.A — Intertheory relations: expanded research subjects
+
+- Interpretability of one theory in another
+- Bi-interpretability and definitional equivalence
+- Reductive relationships between theories
+- Shared-interface theory amalgamation
+- Bridge principles between vocabularies
+- Translation of theorem dependencies
+- Conservative extension by new definitions
+- Model expansion along a theory translation
+- Comparison of incompatible background axioms
+- Local versus global unification of theories
+
+**Research question:** What bridge rules are justified, and do they preserve old conclusions?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://iep.utm.edu/insti-th/). This is a division-level reference, not individual certification of all listed entries.
+
 ## Division 9 — Formal Abstraction, Representation and Transformation
 
 - Mathematical Abstraction
@@ -414,6 +553,22 @@ Scientific reduction and unity are active subjects of philosophical and methodol
 - Simulation Relations
 - Abstraction Error Analysis
 - Limits of Representation Transfer
+
+### 9.A — Abstraction and transformations: expanded research subjects
+
+- Galois connections for abstract interpretation
+- Sound abstraction functions
+- Concretization of abstract states
+- Refinement mappings between transition systems
+- Observational equivalence of representations
+- Abstraction-induced information loss
+- Commuting abstraction and execution diagrams
+- Simulation relations across abstraction layers
+- Correctness of bidirectional transformations
+
+**Research question:** Which observable behavior is retained and which detail is deliberately discarded?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://arxiv.org/abs/1803.05316). This is a division-level reference, not individual certification of all listed entries.
 
 ## Division 10 — Compositional Mathematics and Open Systems
 
@@ -455,6 +610,23 @@ Scientific reduction and unity are active subjects of philosophical and methodol
 
 Applied category theory provides a substantial research foundation for this division, including mathematical models of open systems and techniques for combining them through compatible interfaces.
 
+### 10.A — Open and compositional systems: expanded research subjects
+
+- Open-system boundary interfaces
+- Spans and cospans for interconnection
+- Pushout composition of cospans
+- Decorated cospans for internal structure
+- Wiring diagrams and operadic substitution
+- Black-box semantics of interconnected systems
+- Hypergraph category composition
+- Sequential and parallel composition of processes
+- Port compatibility constraints
+- Trace operators for feedback
+
+**Research question:** Can components be interconnected while preserving the specified external behavior?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/lecture-videos-and-readings/chapter-6-circuits-hypergraph-categories-and-operads/). This is a division-level reference, not individual certification of all listed entries.
+
 ## Division 11 — Multilevel, Multiscale and Hierarchical Formal Sciences
 
 - Multilevel Mathematics
@@ -489,6 +661,23 @@ Applied category theory provides a substantial research foundation for this divi
 - Macro-to-Micro Constraints
 - Local-to-Global Principles
 - Limits of Multiscale Integration
+
+### 11.A — Multilevel and multiscale integration: expanded research subjects
+
+- Coarse-graining maps between state spaces
+- Fine-to-coarse model consistency
+- Closure assumptions in multiscale models
+- Homogenization with scale separation
+- Coupling of discrete and continuous scales
+- Microscopic-to-macroscopic observables
+- Multiresolution representation maps
+- Interlevel conservation constraints
+- Hierarchical parameter sharing
+- Propagation of approximation error between scales
+
+**Research question:** How does a local model produce a justified larger-scale description?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://fmi-standard.org/docs/3.0.2/). This is a division-level reference, not individual certification of all listed entries.
 
 ## Division 12 — Integrated Computational Sciences
 
@@ -530,6 +719,23 @@ Applied category theory provides a substantial research foundation for this divi
 
 The University of California, Berkeley's Ptolemy II research provides a practical example of heterogeneous computational models operating together through explicitly defined semantics.
 
+### 12.A — Computation and program composition: expanded research subjects
+
+- Sequential composition of effectful programs
+- Compositional operational semantics
+- Typed module interfaces
+- Parametric module composition
+- Process algebra parallel operators
+- Synchronization of communicating processes
+- Message-passing protocol composition
+- Composition of independently compiled modules
+- Certified linking of code
+- Compositional resource accounting
+
+**Research question:** Which guarantees of individual programs remain true when linked or executed together?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://doi.org/10.1016/j.scico.2013.09.013). This is a division-level reference, not individual certification of all listed entries.
+
 ## Division 13 — Integrated Algorithms and Complexity Sciences
 
 - Algorithmic Composition
@@ -558,6 +764,23 @@ The University of California, Berkeley's Ptolemy II research provides a practica
 - End-to-End Complexity Analysis
 - Compositional Performance Guarantees
 - Limits of Algorithmic Integration
+
+### 13.A — Algorithms and complexity integration: expanded research subjects
+
+- Reduction chains and accumulated overhead
+- Composition of approximation algorithms
+- Error propagation through algorithm pipelines
+- Time and space trade-offs across stages
+- Composable randomized failure bounds
+- Parallel work-span composition
+- Communication overhead of distributed subroutines
+- Parameterized reductions across problems
+- Hybrid exact and heuristic solvers
+- End-to-end cost of preprocessing and inference
+
+**Research question:** Does the total resource or error bound account for every stage and interface?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://mathscinet.ams.org/mathscinet/msc/msc2020.html?t=03-XX). This is a division-level reference, not individual certification of all listed entries.
 
 ## Division 14 — Integrated Probability, Statistics and Uncertainty
 
@@ -617,6 +840,24 @@ The University of California, Berkeley's Ptolemy II research provides a practica
 
 Tobias Fritz's research on Markov categories illustrates how category theory can provide a common mathematical setting for probabilistic processes, conditional independence and statistical concepts.
 
+### 14.A — Probability and statistics integration: expanded research subjects
+
+- Couplings of probability measures
+- Joint distributions with compatible marginals
+- Markov kernels and kernel composition
+- Disintegration of joint measures
+- Conditional independence and factorization
+- Factor graphs for joint inference
+- Message passing on graphical models
+- Hierarchical statistical pooling
+- Evidence synthesis with correlated studies
+- Uncertainty propagation under dependence
+- Joint calibration of multimodal predictors
+
+**Research question:** What dependence structure and shared assumptions justify combining uncertain evidence?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://arxiv.org/abs/1803.05316). This is a division-level reference, not individual certification of all listed entries.
+
 ## Division 15 — Integrated Information and Knowledge Sciences
 
 - Information Integration
@@ -654,6 +895,23 @@ Tobias Fritz's research on Markov categories illustrates how category theory can
 - Limits of Information and Knowledge Integration
 
 The Modular Mathematical Theories (MMT) framework is a relevant research example because it represents mathematical knowledge through modular theories and meaning-preserving relationships between them.
+
+### 15.A — Information and knowledge integration: expanded research subjects
+
+- Composition of communication channels
+- Information loss under processing pipelines
+- Joint source and channel design
+- Distributed information aggregation
+- Multi-view representation alignment
+- Cross-modal information fusion
+- Sufficient statistics for shared inference
+- Consistency of linked knowledge representations
+- Provenance of transformed information
+- Information redundancy versus complementarity
+
+**Research question:** What information is gained, duplicated or lost when representations are combined?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://www.itsoc.org/). This is a division-level reference, not individual certification of all listed entries.
 
 ## Division 16 — Integrated Ontology, Semantics and Classification Sciences
 
@@ -717,6 +975,24 @@ The Modular Mathematical Theories (MMT) framework is a relevant research example
 
 W3C's formal semantics for OWL and OMG's DOL specification provide established technical foundations for semantic representation and cross-language interoperability.
 
+### 16.A — Ontology and semantic interoperability: expanded research subjects
+
+- Ontology alignment with explicit relation types
+- Logical consequences of ontology mappings
+- Conservative ontology merge
+- Detection of unsatisfiable merged classes
+- Schema mappings and data transformations
+- Semantic mediation between vocabularies
+- Shared identifiers versus equivalent entities
+- Unit and dimension alignment in linked data
+- Mapping provenance and version compatibility
+- Competency questions for combined ontologies
+- Lossy translation between representation languages
+
+**Research question:** Can the merged representation answer its intended questions without unintended entailments?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://www.w3.org/TR/owl2-direct-semantics/). This is a division-level reference, not individual certification of all listed entries.
+
 ## Division 17 — Integrated Systems, Cybernetics and Control Sciences
 
 - Integrated Systems Theory
@@ -753,6 +1029,24 @@ W3C's formal semantics for OWL and OMG's DOL specification provide established t
 - Integrated Systems Optimization
 - Limits of System Interconnection
 
+### 17.A — Systems and control integration: expanded research subjects
+
+- Assume–guarantee component contracts
+- Composition of input-output interfaces
+- Small-gain conditions for interconnected systems
+- Passivity preservation under interconnection
+- Feedback well-posedness
+- Interconnected state-space realizations
+- Distributed observer coordination
+- Hierarchical control consistency
+- Hybrid automaton composition
+- Stability under networked interconnection
+- Fault propagation across component boundaries
+
+**Research question:** Are component guarantees sufficient for global stability, compatibility or safety?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://www.sciencedirect.com/science/article/pii/S0005109821004337). This is a division-level reference, not individual certification of all listed entries.
+
 ## Division 18 — Integrated Network and Complexity Sciences
 
 - Networks of Networks
@@ -785,6 +1079,23 @@ W3C's formal semantics for OWL and OMG's DOL specification provide established t
 - Emergence Across Organizational Levels
 - Integrated Network Resilience
 - Limits of Network-Based Representation
+
+### 18.A — Network and complexity integration: expanded research subjects
+
+- Interdependent network coupling
+- Multilayer adjacency representations
+- Aggregation of network layers
+- Coupling-induced synchronization
+- Cascade propagation across networks
+- Graph quotient representations
+- Coarse-grained network dynamics
+- Cross-layer centrality measures
+- Joint network inference
+- Structural versus dynamical network equivalence
+
+**Research question:** What changes when separate network layers interact, and which aggregation loses information?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://networksciencebook.com/). This is a division-level reference, not individual certification of all listed entries.
 
 ## Division 19 — Integrated Modeling, Simulation and Metamodeling
 
@@ -847,6 +1158,24 @@ W3C's formal semantics for OWL and OMG's DOL specification provide established t
 
 FMI and SSP are concrete published standards supporting the exchange and combination of simulation models and their parameterized system structures.
 
+### 19.A — Modeling and simulation integration: expanded research subjects
+
+- Model exchange versus co-simulation
+- Functional Mock-up Units and interface contracts
+- Communication-step error in co-simulation
+- Algebraic loop handling in coupled simulations
+- Synchronization of discrete-event and continuous models
+- Conservation checking across numerical interfaces
+- Model coupling stability
+- Parameter and unit reconciliation
+- Component solver error propagation
+- Coupled-model validation against independent observations
+- Reproducible co-simulation configuration
+
+**Research question:** Does model interoperability preserve numerical and physical validity under the chosen coupling method?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://fmi-standard.org/docs/3.0.2/). This is a division-level reference, not individual certification of all listed entries.
+
 ## Division 20 — Integrated Decision, Game and Collective Choice Sciences
 
 ### 20.1 Integrated Decision Sciences
@@ -896,6 +1225,23 @@ FMI and SSP are concrete published standards supporting the exchange and combina
 
 Compositional game theory is an especially strong example of the proposed Super Formal Sciences scope: published research uses categorical composition to connect smaller strategic games into larger games.
 
+### 20.A — Decision, game and collective choice integration: expanded research subjects
+
+- Coordinated decisions under shared constraints
+- Joint influence diagram composition
+- Decentralized partially observable decision models
+- Aggregation of stakeholder preferences
+- Compatibility of individual and collective objectives
+- Negotiation over shared resources
+- Multiagent coordination under incomplete information
+- Social welfare versus equilibrium criteria
+- Mechanism compatibility across interacting markets
+- Consistency of sequential group decisions
+
+**Research question:** Which objectives and information are shared, and which conflicts cannot be removed by aggregation?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://www.informs.org/). This is a division-level reference, not individual certification of all listed entries.
+
 ## Division 21 — Integrated Optimization and Operations Research
 
 - Multidisciplinary Design Optimization
@@ -938,6 +1284,24 @@ Compositional game theory is an especially strong example of the proposed Super 
 - Limits of Global Optimization
 
 Multifidelity optimization is already an established area of research, combining models of differing computational costs and accuracy to address optimization and uncertainty problems.
+
+### 21.A — Optimization integration: expanded research subjects
+
+- Consensus optimization formulations
+- Decomposition of coupled constraints
+- Distributed primal-dual coordination
+- Alternating direction method of multipliers conditions
+- Exchange of bounds between subproblems
+- Coordination of multistage recourse
+- Multiobjective scalarization consistency
+- Resource allocation with interacting subsystems
+- Coupled optimization and simulation loops
+- Convergence of block-coordinate schemes
+- Distributed stopping criteria
+
+**Research question:** Does solving coordinated subproblems yield a feasible and optimal solution to the declared joint problem?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://stanford.edu/~boyd/cvxbook/). This is a division-level reference, not individual certification of all listed entries.
 
 ## Division 22 — Integrated Intelligence and Learning Sciences
 
@@ -1001,6 +1365,24 @@ Multifidelity optimization is already an established area of research, combining
 
 This division is interdisciplinary. It includes established AI research areas alongside broader organizational topics for investigating their integration. It does not assume that combining intelligence systems necessarily produces general intelligence.
 
+### 22.A — Intelligence and learning integration: expanded research subjects
+
+- Neuro-symbolic interface semantics
+- Composition of learned and verified components
+- Multimodal feature alignment
+- Ensemble prediction under correlated errors
+- Mixture-of-experts routing conditions
+- Distributed learning aggregation assumptions
+- Federated optimization under heterogeneous data
+- Sequential decision and prediction coupling
+- Calibration of composed learning pipelines
+- Model uncertainty in downstream decisions
+- Joint evaluation of human and algorithmic decisions
+
+**Research question:** Does integration improve the intended outcome against a comparable simpler baseline?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://www.nist.gov/itl/ai-risk-management-framework). This is a division-level reference, not individual certification of all listed entries.
+
 ## Division 23 — Integrated Measurement and Evaluation Sciences
 
 - Measurement System Integration
@@ -1038,6 +1420,23 @@ This division is interdisciplinary. It includes established AI research areas al
 
 A central research question is whether measurements from distinct systems can be combined without losing meaning or introducing misleading comparisons.
 
+### 23.A — Measurement and evaluation integration: expanded research subjects
+
+- Shared measurand definitions across instruments
+- Calibration transfer between measurement systems
+- Covariance-aware combination of estimates
+- Unit conversion and dimensional compatibility
+- Cross-instrument reproducibility studies
+- Measurement invariance across populations
+- Composite indicator aggregation assumptions
+- Propagation of uncertainty through measurement chains
+- Reference-standard alignment
+- Comparable evaluation protocols
+
+**Research question:** Do measurements represent the same quantity, and are dependencies included in the uncertainty budget?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://www.bipm.org/en/committees/jc/jcgm/publications/). This is a division-level reference, not individual certification of all listed entries.
+
 ## Division 24 — Integrated Causality and Explanatory Sciences
 
 - Causal Model Integration
@@ -1074,6 +1473,23 @@ A central research question is whether measurements from distinct systems can be
 - Limits of Causal Integration
 
 This division investigates when causal explanations or models developed independently can be related. It must distinguish empirical evidence for a causal relationship from a merely mathematical correspondence.
+
+### 24.A — Causal and explanatory integration: expanded research subjects
+
+- Structural causal model composition
+- Compatibility of causal graphs with shared variables
+- Transportability of causal effects across populations
+- Data fusion for causal identification
+- Selection diagrams for domain differences
+- Joint experimental and observational evidence
+- Mechanism invariance across environments
+- Cross-scale causal abstraction
+- Intervention consistency between model layers
+- Identifiability under merged evidence
+
+**Research question:** Can separate studies or causal models jointly identify a target effect under stated assumptions?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://arxiv.org/abs/1503.01603). This is a division-level reference, not individual certification of all listed entries.
 
 ## Division 25 — Integrated Cryptography, Privacy, Risk and Reliability
 
@@ -1121,6 +1537,24 @@ This division investigates when causal explanations or models developed independ
 - Fault Tolerance Across Systems
 - Assurance of Interdependent Systems
 - Limits of Compositional Security and Reliability
+
+### 25.A — Security, privacy and reliability integration: expanded research subjects
+
+- Sequential composition of differential privacy guarantees
+- Parallel composition under disjoint privacy units
+- Privacy accounting across repeated releases
+- Composition of cryptographic security experiments
+- Universal composability under specified ideal functionalities
+- Shared randomness and correlated security failures
+- Joint threat models for connected components
+- Common-cause reliability dependencies
+- Risk aggregation under correlated losses
+- Compositional failure propagation
+- End-to-end security assumption inventory
+
+**Research question:** Which adversary, privacy unit and dependency conditions govern the combined guarantee?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://csrc.nist.gov/pubs/sp/800/226/final). This is a division-level reference, not individual certification of all listed entries.
 
 ## Division 26 — Integrated Formal Verification, Validation and Assurance
 
@@ -1189,6 +1623,25 @@ This division investigates when causal explanations or models developed independ
 
 NASA's CoCoSim research demonstrates contract-based compositional verification. Inria's Deducteam research similarly investigates translating and checking proofs across distinct logical and computational environments.
 
+### 26.A — Integrated verification and assurance: expanded research subjects
+
+- Interface assumption discharge
+- Contract compatibility checking
+- Compositional refinement proofs
+- Circular assume–guarantee reasoning conditions
+- Independent checking of imported proof certificates
+- Translation correctness between proof systems
+- Specification coverage across component boundaries
+- Vacuity checks in composed systems
+- Compositional invariant verification
+- System-level counterexample reconstruction
+- Traceability of evidence to joint claims
+- Assurance gaps at integration interfaces
+
+**Research question:** Does every assumption have a matching guarantee, and does the combined proof establish the intended system property?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://www.sciencedirect.com/science/article/pii/S0167642314000057). This is a division-level reference, not individual certification of all listed entries.
+
 ## Division 27 — Formal Integration Languages, Standards and Infrastructure
 
 *Applied and infrastructural subjects supporting the practical implementation of formal integration research.*
@@ -1228,6 +1681,23 @@ NASA's CoCoSim research demonstrates contract-based compositional verification. 
 
 These technologies are included as instruments and implementations of integration research, not as independent branches of pure mathematics.
 
+### 27.A — Integration languages and standards: expanded research subjects
+
+- Interface definition language semantics
+- Versioned exchange schema compatibility
+- Canonical representation versus interoperable mappings
+- Model serialization round-trip tests
+- Semantic version compatibility of formal libraries
+- Machine-readable proof dependency records
+- Cross-tool test fixtures
+- Shared identifier resolution
+- Standards conformance versus semantic correctness
+- Interoperability test suites with negative cases
+
+**Research question:** Which versioned interface contract is actually shared across tools and what does conformance prove?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://fmi-standard.org/docs/3.0.2/). This is a division-level reference, not individual certification of all listed entries.
+
 ## Division 28 — Philosophy and Methodology of Formal Unification
 
 - Philosophy of Mathematical Unification
@@ -1263,6 +1733,23 @@ These technologies are included as instruments and implementations of integratio
 - Ontological Limits of Integration
 
 Scientific unification is not synonymous with making all sciences identical. The philosophical literature recognizes multiple forms of integration and also examines the legitimate preservation of independent theories and perspectives.
+
+### 28.A — Philosophy and methodology: expanded research subjects
+
+- Unification versus reduction of theories
+- Scientific pluralism in formal modeling
+- Explanatory integration without ontological identity
+- Abstraction choice and purpose dependence
+- Comparative theory evaluation criteria
+- Methodological triangulation across formalisms
+- Limits of analogy as integration evidence
+- Local integration without global equivalence
+- Preserving disagreement between models
+- Evidence needed for claims of unification
+
+**Research question:** Does the proposed integration clarify a real relationship without erasing important differences?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://plato.stanford.edu/entries/scientific-pluralism/). This is a division-level reference, not individual certification of all listed entries.
 
 ## Division 29 — Responsible Integration and Formal Research Evaluation
 
@@ -1301,6 +1788,23 @@ Scientific unification is not synonymous with making all sciences identical. The
 - Human Interpretability of Integrated Formal Systems
 
 The central research principle here is that a formally consistent representation is not automatically accurate, desirable, ethical or appropriate for its intended application.
+
+### 29.A — Responsible integration: expanded research subjects
+
+- Integration-induced privacy leakage assessment
+- Error propagation to affected populations
+- Value conflicts in combined objectives
+- Distributional effects of integrated decisions
+- Resource and burden transfer across components
+- Accessibility of shared formal representations
+- Reproducibility with confidential inputs
+- Transparent reporting of integration failures
+- Responsibility for incompatible interface assumptions
+- Independent evaluation of integration trade-offs
+
+**Research question:** Who benefits or bears costs from the integration, and how can these consequences be measured?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://www.nist.gov/itl/ai-risk-management-framework). This is a division-level reference, not individual certification of all listed entries.
 
 ## Division 30 — Fundamental Limits and Open Research in Formal Integration
 
@@ -1375,6 +1879,25 @@ The central research principle here is that a formally consistent representation
 - Formal Evaluation of Integration Benefits and Limitations
 
 These are research directions and questions, not claims that general solutions already exist.
+
+### 30.A — Limits and open research: expanded research subjects
+
+- Noncompositionality of selected semantic properties
+- Undecidability of unrestricted theory combination
+- State-space explosion under composition
+- Incompatible axiom sets in merged theories
+- Loss of expressivity under translation
+- Underdetermination of joint distributions by marginals
+- Nonidentifiability of coupled model parameters
+- Nonconvergence of unqualified distributed optimization
+- Failure of local stability to imply global stability
+- Limits of interoperability without shared semantics
+- Scalability of compositional assurance
+- Open research on heterogeneous proof transport
+
+**Research question:** Where do integration methods fail, and what restricted assumptions permit a defensible result?
+
+**Reference anchor:** [Relevant disciplinary or methodological source](https://doi.org/10.1016/j.scico.2013.09.013). This is a division-level reference, not individual certification of all listed entries.
 
 ## Research validation and mathematical demonstrations
 
@@ -1650,3 +2173,64 @@ Together, these three Tablets provide complementary areas of general human knowl
 The strongest scientific foundation for the third Tablet is not a hypothetical universal theory of everything. It is the substantial body of existing mathematical research into compositionality, category theory, logical frameworks, interoperability and structural relationships.
 
 That gives Super Formal Sciences a substantive research identity of its own while preserving its relationships with the first two Tablets. ❤️
+
+## Expanded integration research and alignment — 30 November 2026
+
+This extension retains the current public Tablet's original research entries, demonstrations, source register and division structure. It adds targeted research subdivisions to all 30 divisions. The primary organizing question is integration: the existence, compatibility and consequences of a specified relationship between formal structures, theories, models or methods. The categories include established fields, specialist techniques and editorial research questions; they are not all independent disciplines.
+
+### Alignment with expanded Formal and Meta Formal Sciences
+
+The original 20-row mapping includes the 18 principal divisions of Tablet 01 and two cross-cutting areas. Tablet 01 now has 1,830 enumerated entries and Tablet 02 has 1,769. This supplement maps representative subjects to integration questions and relevant meta-level conditions; it is not a complete entry-by-entry crosswalk.
+
+| Formal domain | Super integration subject | Meta-level condition |
+| --- | --- | --- |
+| Logic | Combining calculi and decision procedures | Soundness, expressivity, disjoint signatures and shared assumptions |
+| Mathematics | Functors, theory morphisms and universal constructions | Coherence, preservation, foundational conventions |
+| Probability | Couplings and composed kernels | Compatible marginals and measurable structure |
+| Statistics | Hierarchical pooling and evidence synthesis | Dependence, identification and comparable estimands |
+| Computer science | Module linking and process composition | Interface semantics, refinement and correctness |
+| Information | Composed channels and multimodal fusion | Information measures and data-processing assumptions |
+| Systems | Open-system composition | Boundary assumptions and global invariants |
+| Control | Interconnected feedback systems | Well-posedness, stability and disturbance assumptions |
+| Complexity | Composition of algorithms and nonlinear systems | Distinguish computation cost from collective dynamics |
+| Decisions | Coordinated and collective decisions | Preference axioms and shared constraints |
+| Games | Coupled strategic interactions | Equilibrium and information assumptions |
+| Optimization | Decomposition and consensus | Feasibility, convergence and certificates |
+| Networks | Interdependent and multilayer networks | Sampling, aggregation and dynamics |
+| Simulation | Model exchange and co-simulation | Interface compatibility and numerical validation |
+| AI | Composed learning and reasoning systems | Evaluation validity, error dependence and generalization |
+| Measurement | Combined measurements and calibration transfer | Common measurand, covariance and traceability |
+| Representation | Ontology and schema alignment | Semantic equivalence and entailment preservation |
+| Cryptography/coding | Protocol and privacy composition | Threat model, privacy unit and error-model assumptions |
+
+### Selected research findings and boundaries
+
+| Research reference | Contribution | Limit |
+| --- | --- | --- |
+| [Fong and Spivak, Seven Sketches in Compositionality](https://arxiv.org/abs/1803.05316) | Categorical tools for composition, including enriched categories, profunctors, cospans and operads | A categorical model requires a specific interpretation; it does not prove universal interoperability |
+| [Institution Theory](https://iep.utm.edu/insti-th/) | Satisfaction compatibility between translated sentences and reducts of models | Truth preservation under signature change does not establish that arbitrary theories have a shared model |
+| [Compositional assume–guarantee reasoning for input/output component theories](https://www.sciencedirect.com/science/article/pii/S0167642314000057) | Compositional rules in a specific asynchronous interface model | Soundness and completeness are relative to the defined model and operators |
+| [A meta-theory for component interfaces with contracts on ports](https://doi.org/10.1016/j.scico.2013.09.013) | Formal interface composition, refinement and compatibility | Compatibility is defined relative to the framework, not all possible implementations |
+| [Assume-guarantee contracts for continuous-time systems](https://www.sciencedirect.com/science/article/pii/S0005109821004337) | Conditions for inferring global contracts from components | Local contracts alone do not automatically imply a global property |
+| [Functional Mock-up Interface 3.0.2](https://fmi-standard.org/docs/3.0.2/) | Standard interfaces for exchanging and executing dynamic models | File and interface compatibility do not establish numerical stability or predictive validity |
+| [NIST SP 800-226](https://csrc.nist.gov/pubs/sp/800/226/final) | Evaluation of differential privacy claims and assumptions | Composed guarantees depend on the actual mechanisms and privacy definitions |
+
+### Additional worked demonstrations
+
+1. **Composition and identity.** For f(x)=2x and g(x)=x+1 on the real numbers, g(f(3))=7 while f(g(3))=8. Both compositions exist but order matters. Associativity of function composition is not commutativity.
+2. **Shared interface.** Two finite sets A={a,b} and B={b,c} share I={b} via inclusions. Their pushout in sets identifies the two copies of b and has three elements. This construction depends on the chosen interface maps; it does not identify unrelated elements.
+3. **Compatible marginals are insufficient.** Two fair binary variables can be independent, giving probability 1/4 to both being 1, or perfectly correlated, giving probability 1/2. The marginal probabilities are identical. Joint inference needs dependence assumptions.
+4. **Composed error.** If f is approximated uniformly within 0.1 on its input domain, and g is 2-Lipschitz on a domain containing both f and its approximation, the propagated discrepancy in g is at most 0.2. If g is also approximated uniformly within 0.05 there, the final bound is 0.25 by the triangle inequality. The domain and Lipschitz conditions are essential.
+5. **Coupled stability counterexample.** Each isolated scalar system x'=−x or y'=−y is stable. Coupling x'=−x+2y and y'=2x−y yields eigenvalues 1 and −3, so the origin is unstable. Local stability does not imply stability after interconnection.
+6. **Contract compatibility.** Component A guarantees an output in [0,1] when its input is valid. Component B assumes an input in [0,0.5]. A's guarantee does not discharge B's assumption. Either strengthen A's guarantee, adapt the interface with a justified transformation, or revise the design.
+7. **Covariance-aware integration.** Two unbiased estimates of one quantity each have variance 4. Their average has variance 2 if independent, but variance 4 if perfectly positively correlated. Combining estimates does not necessarily halve variance.
+8. **Privacy composition.** Two mechanisms each satisfying pure 0.4 differential privacy under the same neighboring-dataset relation have a basic sequential-composition bound of 0.8 for their joint release. Actual mechanism guarantees and the applicable composition theorem must be established separately.
+9. **Coupled constraints.** Two independent optimizers each select x=4 and y=4 under individual bounds 0≤x,y≤4. The joint constraint x+y≤5 makes the pair infeasible. A shared resource constraint requires coordination rather than merely combining local optima.
+
+### Verification and research continuation
+
+For each integration entry, specify the components, their internal and external languages, the relationship or interface, the semantics and assumptions, the desired invariant, the composition operator, the comparison baseline, and the evidence needed to justify preservation. Test incompatible interfaces, conflicting axioms, missing dependencies, noncommuting operations, numerical instability, correlated errors, infeasible resource allocations and invalid generalizations. Distinguish proof, conditional guarantee, experimental finding and unresolved research question.
+
+Preserve the distinctions between Formal (object-level structures), Meta (foundations and validity), Super (integration), Hyper (higher-order or recursive structure), Ultra (scale and limits), Quantum (quantum-specific formalisms), Magic (fictional models), and Transformative (formal change). Cross-list only where the primary research question warrants it.
+
+No absolute completeness, semantic deduplication, universal unification or independent topic-level scientific certification is asserted. The new references were used at the division or selected-method level; several anchors are broad background references. The original source register and limitations remain applicable.
