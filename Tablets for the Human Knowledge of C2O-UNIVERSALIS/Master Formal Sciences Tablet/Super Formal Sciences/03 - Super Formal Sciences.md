@@ -407,6 +407,25 @@ Logical combination is an established research subject. Different combinations r
 
 **Reference anchor:** [Relevant disciplinary or methodological source](https://iep.utm.edu/insti-th/). This is a division-level reference, not individual certification of all listed entries.
 
+### 4.C — Further specialist coverage: Decision-procedure combination
+
+- Purification of mixed-signature formulas
+- Shared-variable equality arrangements
+- Equality propagation between theory solvers
+- Convex versus nonconvex theory combination
+- Stable infiniteness of component theories
+- Combination over common sorts
+- Finite-domain compatibility constraints
+- Polite theory combination
+- Finite witnessability in theory combination
+- Smoothness in theory combination
+- Strong finite witnessability
+- Delayed theory combination
+- Mixed-theory interpolation
+- Combined satisfiability certificates
+
+**Source and boundary:** [Specialist reference](https://link.springer.com/article/10.1007/s10817-025-09746-5). The classical disjoint-signature, stably infinite combination theorem addresses satisfiability with specified restrictions; finite theories need further conditions. Research which arrangements and witness properties justify combination.
+
 ## Division 5 — Institution Theory and Heterogeneous Formal Frameworks
 
 - Institution Theory
@@ -460,6 +479,23 @@ Institution theory, developed by Joseph Goguen and Rod Burstall, is especially r
 **Research question:** Can satisfaction be checked consistently before and after a signature translation?
 
 **Reference anchor:** [Relevant disciplinary or methodological source](https://iep.utm.edu/insti-th/). This is a division-level reference, not individual certification of all listed entries.
+
+### 5.C — Further specialist coverage: Distributed specification semantics
+
+- Heterogeneous imports in distributed specifications
+- Logic graph of admissible translations
+- Language translations versus logic translations
+- Model reducts for translated specifications
+- Logic projections in distributed specifications
+- Conservative extension annotations
+- Heterogeneous ontology alignments
+- Theory interpretations as explicit links
+- Distributed specification network semantics
+- Coherence checks across specification networks
+- Model existence for heterogeneous networks
+- Direct versus translational semantics of DOL
+
+**Source and boundary:** [Specialist reference](https://www.omg.org/spec/DOL/). DOL 1.0 provides a language for linking ontologies, models and specifications in distinct languages. A link or annotation is not itself evidence of conservativity or satisfiability.
 
 ## Division 6 — Integration of Mathematical Foundations
 
@@ -816,6 +852,23 @@ Applied category theory provides a substantial research foundation for this divi
 
 **Reference anchor:** [Relevant disciplinary or methodological source](https://fmi-standard.org/docs/3.0.2/). This is a division-level reference, not individual certification of all listed entries.
 
+### 11.C — Further specialist coverage: Heterogeneous multiscale methods
+
+- Microscopic closure estimation at macroscopic quadrature points
+- Compression of microscopic states into macrovariables
+- Reconstruction of microstates from macrovariables
+- Microproblem boundary condition sensitivity
+- Representative volume element coupling
+- Sampling error in microscopic closure estimates
+- Macro-discretization versus micro-discretization error
+- Scale-separation error in heterogeneous multiscale methods
+- On-demand microsolver evaluation
+- Concurrent versus sequential multiscale coupling
+- Local failure of macroscopic closure models
+- Reference solutions for multiscale coupling
+
+**Source and boundary:** [Specialist reference](https://doi.org/10.1103/PhysRevB.67.092101). Heterogeneous multiscale methods use microscopic calculations to supply information unavailable to a macroscopic solver; the coupling, error and scale conditions determine applicability.
+
 ## Division 12 — Integrated Computational Sciences
 
 ### 12.1 Integration of Computational Paradigms
@@ -872,6 +925,25 @@ The University of California, Berkeley's Ptolemy II research provides a practica
 **Research question:** Which guarantees of individual programs remain true when linked or executed together?
 
 **Reference anchor:** [Relevant disciplinary or methodological source](https://doi.org/10.1016/j.scico.2013.09.013). This is a division-level reference, not individual certification of all listed entries.
+
+### 12.C — Further specialist coverage: Verified heterogeneous program linking
+
+- Linking relations at multiple intermediate languages
+- Semantic compatibility of compilation units
+- Separate compilation correctness
+- Horizontal composition of module simulations
+- Vertical composition of compiler-pass simulations
+- Structured simulation relations
+- Contextual equivalence under linking
+- Open-module semantics versus closed-program semantics
+- Link order and symbol resolution assumptions
+- External-call behavior assumptions
+- Shared-memory invariants at module boundaries
+- Cross-language calling convention preservation
+- Verified compiler linking counterexamples
+- Thread-local invariants under composition
+
+**Source and boundary:** [Specialist reference](https://compcert.org/doc/html/compcert.driver.Compiler.html). CompCert's documentation distinguishes correctness of monolithic compilation from separate compilation followed by linking; different verified compiler frameworks support different linking assumptions.
 
 ## Division 13 — Integrated Algorithms and Complexity Sciences
 
@@ -1316,6 +1388,25 @@ W3C's formal semantics for OWL and OMG's DOL specification provide established t
 
 **Reference anchor:** [Relevant disciplinary or methodological source](https://www.sciencedirect.com/science/article/pii/S0005109821004337). This is a division-level reference, not individual certification of all listed entries.
 
+### 17.C — Further specialist coverage: Contract algebra and heterogeneous system interconnection
+
+- Satisfaction of component contracts by implementations
+- Compatibility of a set of contracts
+- Consistency versus compatibility of contracts
+- Contract refinement as substitutability
+- Contract conjunction versus parallel composition
+- Contract quotient for residual requirements
+- Saturation of assume-guarantee contracts
+- Allocation of system requirements to component ports
+- Composition of continuous and discrete behavioral contracts
+- Cross-domain contract compatibility
+- Environmental admissibility under feedback
+- Contract realizability conditions
+- Circular guarantee dependency detection
+- Contract-based responsibility separation
+
+**Source and boundary:** [Specialist reference](https://link.springer.com/article/10.1007/s10703-017-0294-7). Research on contracts for heterogeneous systems separates responsibilities among components. Specify the behavior universe, contract operators and compatibility conditions before transferring a guarantee.
+
 ## Division 18 — Integrated Network and Complexity Sciences
 
 - Networks of Networks
@@ -1365,6 +1456,25 @@ W3C's formal semantics for OWL and OMG's DOL specification provide established t
 **Research question:** What changes when separate network layers interact, and which aggregation loses information?
 
 **Reference anchor:** [Relevant disciplinary or methodological source](https://networksciencebook.com/). This is a division-level reference, not individual certification of all listed entries.
+
+### 18.C — Further specialist coverage: Multilayer network mathematics
+
+- Node-layer tuples and layer aspects
+- Node-aligned versus non-node-aligned networks
+- Diagonal versus general interlayer coupling
+- Supra-adjacency block matrix construction
+- Supra-Laplacian for multilayer diffusion
+- Layer coupling weights and units
+- Interlayer degree correlations
+- Multiplex reducibility criteria
+- Loss of paths under layer aggregation
+- Multilayer connected components
+- Tensor representations of layer interactions
+- Multilayer community resolution parameters
+- Interlayer diffusion timescales
+- Null models retaining layer structure
+
+**Source and boundary:** [Specialist reference](https://arxiv.org/abs/1309.7233). The multilayer-network survey distinguishes representations and generalizes network diagnostics. A flattened adjacency representation can lose the layer-specific structure relevant to dynamics.
 
 ## Division 19 — Integrated Modeling, Simulation and Metamodeling
 
@@ -1749,6 +1859,27 @@ This division is interdisciplinary. It includes established AI research areas al
 
 **Reference anchor:** [Relevant disciplinary or methodological source](https://www.nist.gov/itl/ai-risk-management-framework). This is a division-level reference, not individual certification of all listed entries.
 
+### 22.C — Further specialist coverage: Multimodal learning mechanisms
+
+- Joint versus coordinated modality representations
+- Multimodal representation alignment objectives
+- Cross-modal translation with nonunique targets
+- Temporal alignment of asynchronous modalities
+- Explicit versus implicit multimodal alignment
+- Early feature fusion versus late decision fusion
+- Intermediate representation fusion
+- Missing-modality inference
+- Modality-specific uncertainty weighting
+- Cross-modal knowledge transfer
+- Paired versus unpaired training examples
+- Negative transfer between modalities
+- Modality dominance in shared representations
+- Cross-modal consistency evaluation
+- Ablation of modality contributions
+- Comparison with unimodal baselines
+
+**Source and boundary:** [Specialist reference](https://pubmed.ncbi.nlm.nih.gov/29994351/). Baltrušaitis, Ahuja and Morency distinguish representation, translation, alignment, fusion and co-learning. These are different research problems; fusion alone does not establish generalization or complementary information.
+
 ## Division 23 — Integrated Measurement and Evaluation Sciences
 
 - Measurement System Integration
@@ -1803,6 +1934,23 @@ A central research question is whether measurements from distinct systems can be
 
 **Reference anchor:** [Relevant disciplinary or methodological source](https://www.bipm.org/en/committees/jc/jcgm/publications/). This is a division-level reference, not individual certification of all listed entries.
 
+### 23.C — Further specialist coverage: Joint measurement uncertainty
+
+- Vector-valued measurement models
+- Input covariance matrices in uncertainty propagation
+- Output covariance matrices of measurement models
+- Jacobian-based multivariate uncertainty propagation
+- Joint coverage regions for multiple outputs
+- Marginal coverage versus simultaneous coverage
+- Monte Carlo propagation of joint input distributions
+- Correlation introduced by shared calibration references
+- Covariance between derived measurands
+- Comparison of correlated measurement results
+- Uncertainty of ratios with shared inputs
+- Cross-output uncertainty reporting
+
+**Source and boundary:** [Specialist reference](https://www.bipm.org/en/doi/10.59161/JCGM102-2011). JCGM 102 extends uncertainty evaluation to multiple outputs; separate uncertainty intervals need not describe their joint distribution or coverage.
+
 ## Division 24 — Integrated Causality and Explanatory Sciences
 
 - Causal Model Integration
@@ -1856,6 +2004,25 @@ This division investigates when causal explanations or models developed independ
 **Research question:** Can separate studies or causal models jointly identify a target effect under stated assumptions?
 
 **Reference anchor:** [Relevant disciplinary or methodological source](https://arxiv.org/abs/1503.01603). This is a division-level reference, not individual certification of all listed entries.
+
+### 24.C — Further specialist coverage: Causal model abstraction and transport
+
+- Exact transformations between structural equation models
+- Mapping admissible micro-interventions to macro-interventions
+- Commutativity of intervention and abstraction
+- Pushforward of interventional distributions
+- Order-preserving intervention maps
+- Causal abstraction error across intervention families
+- Observational agreement versus interventional agreement
+- Source and target population selection diagrams
+- Selection nodes identifying mechanism changes
+- Transport formulas derived by do-calculus
+- Transportability identification versus estimation
+- Nontransportability witnesses
+- Data fusion with multiple experimental environments
+- Recoverability under selection bias
+
+**Source and boundary:** [Specialist reference](https://proceedings.mlr.press/r15/rubenstein-17a.html). Exact transformations formalize consistency between structural equation models at different levels. The source does not assert that all observationally equivalent models agree under intervention. For transport, also consult https://pmc.ncbi.nlm.nih.gov/articles/PMC4941504/.
 
 ## Division 25 — Integrated Cryptography, Privacy, Risk and Reliability
 
@@ -2069,6 +2236,23 @@ NASA's CoCoSim research demonstrates contract-based compositional verification. 
 **Research question:** Which proof rule makes local assertions sufficient for the global claim, and what interference or interface assumptions can invalidate it?
 
 **Research anchor:** [Specialist reference](https://www.cambridge.org/core/journals/theory-and-practice-of-logic-programming/article/compositional-verification-in-rewriting-logic/BB7AC42A9DA43517A3D1C5BE0AE40F0C). Other entries in this subdivision are candidate research topics for further specialist validation, not individually verified claims.
+
+### 26.C — Further specialist coverage: Quantitative compositional verification
+
+- Probabilistic automata composition
+- Assume-guarantee rules for probabilistic properties
+- Quantitative regular safety specifications
+- Multiobjective probabilistic model checking
+- Composed bounds on expected total reward
+- Scheduler assumptions in probabilistic composition
+- Nondeterminism resolution across components
+- Component probability guarantee compatibility
+- Counterexample to probabilistic assume-guarantee discharge
+- Uncertain transition probabilities in component models
+- Robust versus nominal probabilistic composition
+- Preservation of quantitative properties under abstraction
+
+**Source and boundary:** [Specialist reference](https://www.sciencedirect.com/science/article/pii/S0890540113001120). The multiobjective model-checking framework establishes compositional reasoning for specified probabilistic automata and quantitative properties; its guarantees require the stated scheduler and composition model.
 
 ## Division 27 — Formal Integration Languages, Standards and Infrastructure
 
@@ -2711,3 +2895,32 @@ The evidence basis is representative research and standards: [Fritz, categorical
 ### Audit disposition
 
 This second pass increases specialist depth without prescribing equal subject counts for different Tablets. The taxonomy remains proposed editorial research organization. Remaining work includes complete semantic deduplication, direct theorem-level source checks, formal subject definitions, and bounded reproducible demonstrations for additional integration methods. The audit does not establish completeness of any division, and it does not establish universal interoperability, stability, efficiency or correctness.
+
+## Third-pass targeted specialist coverage review — 30 November 2026
+
+This review starts from the current public 1,693-entry Tablet, including its already-published second-pass audit. It retains the prior classification and all prior document lines. The review prioritizes previously identified open specialist questions, rather than equalizing entry counts across Tablets.
+
+| Division | Finding and disposition |
+| --- | --- |
+| 4 | The earlier list named Nelson–Oppen but lacked several concrete model-theoretic combination conditions. Expanded using the Journal of Automated Reasoning article on combination properties. |
+| 5 | Added concrete heterogeneous specification semantics using the OMG DOL specification; related theory relations in Division 8 are cross-referenced rather than duplicated. |
+| 11 | Added micro–macro coupling and error mechanisms using the heterogeneous multiscale method research. |
+| 12 | Added separately compiled module and compiler-pass composition, with CompCert documentation as a direct anchor. |
+| 17 | Added contract operators and responsibility-separation research. Distinguish composition, refinement and conjunction. |
+| 18 | Added layer-sensitive representation, coupling and diagnostics using the multilayer-network survey. |
+| 22 | Added distinct representation, alignment, translation, fusion and co-learning questions, supported by the multimodal survey. |
+| 23 | Added joint-output uncertainty and covariance questions using JCGM 102:2011. |
+| 24 | Added intervention-preserving abstraction and transportability conditions using exact transformations and data-fusion research. |
+| 26 | Added quantitative compositional verification, grounded in probabilistic model-checking research. |
+| Other 20 divisions | The current second-pass audit or existing subject hierarchy already identifies broad coverage. No further entries added in this review; no completeness determination made. |
+
+### Additional bounded mathematical checks
+
+1. **Theory combination:** Let one theory require a domain with exactly one element and a second theory require two distinct elements. Each is satisfiable independently, but their conjunction over the same sort is not. Independent satisfiability is insufficient for combination; compatible domains and the hypotheses of the applicable combination theorem matter.
+2. **Correlated outputs:** Suppose X and Y have unit variance and covariance 0.8. The variance of X+Y is 1+1+2(0.8)=3.6. Ignoring covariance gives 2, underestimating uncertainty. This is an exact calculation given the covariance assumptions, not a measured uncertainty budget.
+3. **Intervention-preserving abstraction:** In a structural model let X be a binary cause of Y=X. A macrovariable Z=Y tracks the observational output. If an intervention sets X to 0, then Z=0; if an intervention sets Y to 1 directly, then Z=1 regardless of X. The two micro-interventions cannot both be represented by a single macro-intervention with one fixed output distribution. The intervention mapping must be specified.
+4. **Multimodal redundancy:** If two perfectly duplicated measurements contain the same observed variable, joint observation adds no information beyond one measurement. Complementarity must be investigated relative to the target and the probability model.
+
+### Disposition
+
+This is a bounded specialist review across ten of the existing thirty divisions, with the previous review retained. Source-level abstracts, public documentation and standard overview pages support the specific research families and stated boundaries; the individual new labels are research topics, not independently verified theorems. Full-text theorem-level checks, semantic duplicate analysis, definitions and reproducible benchmarks remain necessary. Do not interpret a larger count as complete research coverage or acceptance.
