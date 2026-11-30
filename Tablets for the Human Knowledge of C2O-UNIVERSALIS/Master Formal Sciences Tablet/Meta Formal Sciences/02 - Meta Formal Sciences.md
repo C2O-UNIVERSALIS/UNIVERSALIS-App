@@ -1,7 +1,7 @@
 # Tablet 02 — Meta Formal Sciences
 
 **Collection:** Tablets for the Human Knowledge of C2O-UNIVERSALIS\
-**Companion** · [01 - Formal Sciences.md](01%20-%20Formal%20Sciences.md)
+**Companion** · [01 - Formal Sciences.md](../Formal%20Sciences/01%20-%20Formal%20Sciences.md)
 **Research scope:** Universal foundations, metatheories, methodologies, structures, relationships, verification, interpretation and limitations of formal knowledge.
 
 ## 1. Scientific foundation and purpose

@@ -8,7 +8,7 @@
 
 Ultra Formal Sciences studies what happens to formal structures and guarantees when the scale of a construction changes. Its organizing questions concern infinite languages, transfinite axiom strength, large families of models and limits along filters. Here, “scale” has several precise meanings. It can be the cardinal bound on a formula, the ordinal indexing a recursion, the size of a model, or the index set and filter used to compare structures. These parameters measure different things.
 
-[Meta Formal Sciences](02%20-%20Meta%20Formal%20Sciences.md) retains general questions about the foundations and validity of theories. [Hyper Formal Sciences](04%20-%20Hyper%20Formal%20Sciences.md) retains higher-order, recursive and reflexive structure. Tablet 05 is the primary entry when an infinitary construction, comparison of axiom strengths or change of scale drives the question.
+[Meta Formal Sciences](../Meta%20Formal%20Sciences/02%20-%20Meta%20Formal%20Sciences.md) retains general questions about the foundations and validity of theories. [Hyper Formal Sciences](../Hyper%20Formal%20Sciences/04%20-%20Hyper%20Formal%20Sciences.md) retains higher-order, recursive and reflexive structure. Tablet 05 is the primary entry when an infinitary construction, comparison of axiom strengths or change of scale drives the question.
 
 ## 2. Master subject classification
 
@@ -38,7 +38,7 @@ Ultra Formal Sciences studies what happens to formal structures and guarantees w
 - Limits of growing structures · ultralimits, metric ultraproducts, and convergence of selected statistics of finite structures. Specify the equivalence relation, topology or notion of convergence.
 - Compositional limits · filtered colimits and accessibility. Check whether the chosen functor preserves the relevant colimits before carrying a guarantee to the limiting object.
 - Asymptotic probability and algorithms · threshold behavior, limiting distributions and resource growth. Give the sequence or ensemble, normalization and mode of convergence, and state whether the claim is uniform in parameters.
-- These methods connect to [Formal Sciences](01%20-%20Formal%20Sciences.md) for ordinary probability and complexity and to [Super Formal Sciences](03%20-%20Super%20Formal%20Sciences.md) for categorical composition. [Keisler, The Ultraproduct Construction](https://ms.mcmaster.ca/~hanj18/jessewebpage_files/keisler-ultraproducts.pdf) · [Lurie, Higher Topos Theory](https://www.math.ias.edu/~lurie/papers/HTT.pdf)
+- These methods connect to [Formal Sciences](../Formal%20Sciences/01%20-%20Formal%20Sciences.md) for ordinary probability and complexity and to [Super Formal Sciences](../Super%20Formal%20Sciences/03%20-%20Super%20Formal%20Sciences.md) for categorical composition. [Keisler, The Ultraproduct Construction](https://ms.mcmaster.ca/~hanj18/jessewebpage_files/keisler-ultraproducts.pdf) · [Lurie, Higher Topos Theory](https://www.math.ias.edu/~lurie/papers/HTT.pdf)
 
 ## 3. Worked demonstrations
 

@@ -8,7 +8,7 @@
 
 Transformative Formal Sciences studies specified mappings between formal artifacts and the evidence that the resulting artifact satisfies a contract. Artifacts include terms, programs, graphs, models, proofs and schemas. Contracts may require preservation of meaning, refinement of allowed behaviors, faithful change propagation or an explicit change to a named property. A transformation record should state the source and target types, preconditions, mapping, observation relation, expected guarantees and evidence.
 
-[Super Formal Sciences](03%20-%20Super%20Formal%20Sciences.md) covers relationships and integration across systems. [Hyper Formal Sciences](04%20-%20Hyper%20Formal%20Sciences.md) covers transformations as part of higher-order, recursive or evolving structures. Tablet 08 is the primary entry when the deliverable is a concrete change and a contract for its effects. [Leroy, Formal Verification of a Realistic Compiler](https://xavierleroy.org/publi/compcert-CACM.pdf)
+[Super Formal Sciences](../Super%20Formal%20Sciences/03%20-%20Super%20Formal%20Sciences.md) covers relationships and integration across systems. [Hyper Formal Sciences](../Hyper%20Formal%20Sciences/04%20-%20Hyper%20Formal%20Sciences.md) covers transformations as part of higher-order, recursive or evolving structures. Tablet 08 is the primary entry when the deliverable is a concrete change and a contract for its effects. [Leroy, Formal Verification of a Realistic Compiler](https://xavierleroy.org/publi/compcert-CACM.pdf)
 
 ## 2. Master subject classification
 

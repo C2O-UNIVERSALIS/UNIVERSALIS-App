@@ -2,7 +2,7 @@
 
 **Collection** · Tablets for the Human Knowledge of C2O-UNIVERSALIS  
 **Public-source review** · 30 November 2026  
-**Companion** · [02 - Meta Formal Sciences.md](02%20-%20Meta%20Formal%20Sciences.md)
+**Companion** · [02 - Meta Formal Sciences.md](../Meta%20Formal%20Sciences/02%20-%20Meta%20Formal%20Sciences.md)
 
 Formal sciences study abstract structures and representations through proof, inference, computation and other mathematical methods. This Tablet includes formal work within applied and interdisciplinary fields. Its outline groups disciplines, methods and concepts for navigation, with intentional cross-listing.
 

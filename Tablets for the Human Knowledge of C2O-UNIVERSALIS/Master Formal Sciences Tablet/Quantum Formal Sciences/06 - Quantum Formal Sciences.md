@@ -8,7 +8,7 @@
 
 Quantum Formal Sciences organizes the mathematical representation of quantum states, measurements, processes, information and computation. Its primary questions concern what the quantum model predicts, permits and requires. A mathematical result is conditional on the specified model. Experimental claims require separate evidence about preparation, measurement and applicability.
 
-The standard working setting below is finite-dimensional. [Formal Sciences](01%20-%20Formal%20Sciences.md) contains the underlying linear algebra, probability, information theory and algorithms. [Super Formal Sciences](03%20-%20Super%20Formal%20Sciences.md) covers composition across theories, while Tablet 06 covers composition where the semantics of quantum operations is central. [Watrous, The Theory of Quantum Information](https://johnwatrous.com/wp-content/uploads/TQI.pdf)
+The standard working setting below is finite-dimensional. [Formal Sciences](../Formal%20Sciences/01%20-%20Formal%20Sciences.md) contains the underlying linear algebra, probability, information theory and algorithms. [Super Formal Sciences](../Super%20Formal%20Sciences/03%20-%20Super%20Formal%20Sciences.md) covers composition across theories, while Tablet 06 covers composition where the semantics of quantum operations is central. [Watrous, The Theory of Quantum Information](https://johnwatrous.com/wp-content/uploads/TQI.pdf)
 
 ## 2. Master subject classification
 
