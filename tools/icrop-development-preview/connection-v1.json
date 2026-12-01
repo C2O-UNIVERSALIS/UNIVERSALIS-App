@@ -1,0 +1,23 @@
+{
+  "id": "icrop.preview.connection",
+  "versions": [
+    "1.0"
+  ],
+  "capability": "preview.status",
+  "edition": "UNIVERSALIS",
+  "application": "UNIVERSALIS-App",
+  "systemAdapter": "UNIVERSALIS-OS",
+  "transport": "HTTP loopback",
+  "roles": [
+    "application",
+    "system-adapter"
+  ],
+  "sourceAccess": false,
+  "endpoints": {
+    "discovery": "GET /v1/connection",
+    "grant": "POST /v1/connection/grants",
+    "revoke": "POST /v1/connection/grants/{id}/revoke",
+    "negotiate": "POST /v1/connection/negotiate",
+    "status": "POST /v1/connection/status"
+  }
+}

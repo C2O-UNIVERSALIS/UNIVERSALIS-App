@@ -1,0 +1,3136 @@
+{
+  "id": "UNIVERSALIS",
+  "port": 8789,
+  "accounts": [
+    [
+      "human",
+      "human",
+      "UNIVERSALIS",
+      "preview"
+    ],
+    [
+      "universal-in",
+      "assistant",
+      "UNIVERSALIS",
+      "preview"
+    ],
+    [
+      "sentinel",
+      "sentinel",
+      "UNIVERSALIS",
+      "preview"
+    ]
+  ],
+  "resources": [
+    [
+      "fixture-edit",
+      "human",
+      "UNIVERSALIS",
+      "preview",
+      "knowledge",
+      "Synthetic editable record",
+      "Local synthetic preview text."
+    ],
+    [
+      "fixture-preview-research",
+      "human",
+      "UNIVERSALIS",
+      "preview",
+      "research",
+      "Synthetic registration exercise",
+      "Synthetic exercise for registration. No empirical result."
+    ]
+  ],
+  "bindings": [],
+  "files": [
+    {
+      "id": "preview-file",
+      "title": "Synthetic workspace file",
+      "revision": 1,
+      "owner": "human",
+      "edition": "UNIVERSALIS",
+      "tenant": "preview"
+    }
+  ],
+  "families": [
+    {
+      "id": "H001",
+      "name": "Formal Sciences",
+      "scope": ""
+    },
+    {
+      "id": "H002",
+      "name": "Physical Sciences",
+      "scope": ""
+    },
+    {
+      "id": "H003",
+      "name": "Life Sciences",
+      "scope": ""
+    },
+    {
+      "id": "H004",
+      "name": "Earth, Space, and Planetary Sciences",
+      "scope": ""
+    },
+    {
+      "id": "H005",
+      "name": "Environmental Sciences",
+      "scope": ""
+    },
+    {
+      "id": "H006",
+      "name": "Agriculture, Food, and Resource Science",
+      "scope": ""
+    },
+    {
+      "id": "H007",
+      "name": "Computer and Information Sciences",
+      "scope": ""
+    },
+    {
+      "id": "H008",
+      "name": "Engineering and Technology",
+      "scope": ""
+    },
+    {
+      "id": "H009",
+      "name": "Health Sciences",
+      "scope": ""
+    },
+    {
+      "id": "H010",
+      "name": "Social Sciences",
+      "scope": ""
+    },
+    {
+      "id": "H011",
+      "name": "Humanities",
+      "scope": ""
+    },
+    {
+      "id": "H012",
+      "name": "Arts and Creative Expression",
+      "scope": ""
+    },
+    {
+      "id": "H013",
+      "name": "Language and Communications",
+      "scope": ""
+    },
+    {
+      "id": "H014",
+      "name": "Business and Economic Sciences",
+      "scope": ""
+    },
+    {
+      "id": "H015",
+      "name": "Law and Governance",
+      "scope": ""
+    },
+    {
+      "id": "H016",
+      "name": "Education and Learning Sciences",
+      "scope": ""
+    },
+    {
+      "id": "H017",
+      "name": "Security and Protection Sciences",
+      "scope": ""
+    },
+    {
+      "id": "H018",
+      "name": "Transportation and Infrastructure",
+      "scope": ""
+    },
+    {
+      "id": "H019",
+      "name": "Human Development and Civilization",
+      "scope": ""
+    },
+    {
+      "id": "H020",
+      "name": "Meta-Knowledge Sciences",
+      "scope": ""
+    },
+    {
+      "id": "H021",
+      "name": "Sentience Sciences",
+      "scope": ""
+    },
+    {
+      "id": "H022",
+      "name": "Human Avatar Alchemy",
+      "scope": ""
+    },
+    {
+      "id": "H023",
+      "name": "Human Body Alchemy",
+      "scope": ""
+    },
+    {
+      "id": "H024",
+      "name": "Human Consciousness Alchemy",
+      "scope": ""
+    },
+    {
+      "id": "H025",
+      "name": "Human Emotion Alchemy",
+      "scope": ""
+    },
+    {
+      "id": "H026",
+      "name": "Human Heart Alchemy",
+      "scope": ""
+    },
+    {
+      "id": "H027",
+      "name": "Human Intelligence Alchemy",
+      "scope": ""
+    },
+    {
+      "id": "H028",
+      "name": "Human Mind Alchemy",
+      "scope": ""
+    },
+    {
+      "id": "H029",
+      "name": "Human Sentience Alchemy",
+      "scope": ""
+    },
+    {
+      "id": "H030",
+      "name": "Human Soul Alchemy",
+      "scope": ""
+    },
+    {
+      "id": "H031",
+      "name": "Human Spirit Alchemy",
+      "scope": ""
+    },
+    {
+      "id": "H032",
+      "name": "Daemon Philosophy",
+      "scope": ""
+    },
+    {
+      "id": "H033",
+      "name": "The Golden Compass",
+      "scope": ""
+    },
+    {
+      "id": "H034",
+      "name": "The 12 Disciples of Christ",
+      "scope": ""
+    },
+    {
+      "id": "H035",
+      "name": "The 12 Zodiacs",
+      "scope": ""
+    },
+    {
+      "id": "H036",
+      "name": "The Element - Air",
+      "scope": ""
+    },
+    {
+      "id": "H037",
+      "name": "The Element - Earth",
+      "scope": ""
+    },
+    {
+      "id": "H038",
+      "name": "The Element - Fire",
+      "scope": ""
+    },
+    {
+      "id": "H039",
+      "name": "The Element - Spirit",
+      "scope": ""
+    },
+    {
+      "id": "H040",
+      "name": "The Element - Water",
+      "scope": ""
+    },
+    {
+      "id": "H041",
+      "name": "The Magnum Opus",
+      "scope": ""
+    },
+    {
+      "id": "H042",
+      "name": "The Philosopher's Stone",
+      "scope": ""
+    },
+    {
+      "id": "H043",
+      "name": "The Tesseract",
+      "scope": ""
+    }
+  ],
+  "sections": [
+    [
+      "01 — Identity"
+    ],
+    [
+      "02 — Purpose"
+    ],
+    [
+      "03 — Subjects"
+    ],
+    [
+      "04 — Foundational Knowledge"
+    ],
+    [
+      "05 — Research Questions"
+    ],
+    [
+      "06 — Research Methods"
+    ],
+    [
+      "07 — Sources and Evidence"
+    ],
+    [
+      "08 — Simulations"
+    ],
+    [
+      "09 — Relationships"
+    ],
+    [
+      "10 — Suite Applicability"
+    ],
+    [
+      "11 — Ethical Alignment"
+    ],
+    [
+      "12 — Universal Safeguard"
+    ],
+    [
+      "13 — Universal Guardrails"
+    ],
+    [
+      "14 — Universal Balance"
+    ],
+    [
+      "15 — Development and Production"
+    ],
+    [
+      "16 — Economy and Optimization"
+    ],
+    [
+      "17 — Knowledge Frontier"
+    ],
+    [
+      "18 — Verification and Review"
+    ],
+    [
+      "19 — Authorship and Rights"
+    ],
+    [
+      "20 — Revision and Improvement"
+    ]
+  ],
+  "editions": [
+    {
+      "id": "UNIVERSALIS",
+      "app": "UNIVERSALIS-App",
+      "system": "UNIVERSALIS-OS",
+      "allocation": 1,
+      "environments": [
+        {
+          "id": "base",
+          "relationships": [
+            {
+              "familyId": "H001",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Formal Sciences"
+              }
+            },
+            {
+              "familyId": "H002",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Physical Sciences"
+              }
+            },
+            {
+              "familyId": "H003",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Life Sciences"
+              }
+            },
+            {
+              "familyId": "H004",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Earth, Space, and Planetary Sciences"
+              }
+            },
+            {
+              "familyId": "H005",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Environmental Sciences"
+              }
+            },
+            {
+              "familyId": "H006",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Agriculture, Food, and Resource Science"
+              }
+            },
+            {
+              "familyId": "H007",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Computer and Information Sciences"
+              }
+            },
+            {
+              "familyId": "H008",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Engineering and Technology"
+              }
+            },
+            {
+              "familyId": "H009",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Health Sciences"
+              }
+            },
+            {
+              "familyId": "H010",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Social Sciences"
+              }
+            },
+            {
+              "familyId": "H011",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Humanities"
+              }
+            },
+            {
+              "familyId": "H012",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Arts and Creative Expression"
+              }
+            },
+            {
+              "familyId": "H013",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Language and Communications"
+              }
+            },
+            {
+              "familyId": "H014",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Business and Economic Sciences"
+              }
+            },
+            {
+              "familyId": "H015",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Law and Governance"
+              }
+            },
+            {
+              "familyId": "H016",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Education and Learning Sciences"
+              }
+            },
+            {
+              "familyId": "H017",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Security and Protection Sciences"
+              }
+            },
+            {
+              "familyId": "H018",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Transportation and Infrastructure"
+              }
+            },
+            {
+              "familyId": "H019",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Human Development and Civilization"
+              }
+            },
+            {
+              "familyId": "H020",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Meta-Knowledge Sciences"
+              }
+            },
+            {
+              "familyId": "H021",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Sentience Sciences"
+              }
+            },
+            {
+              "familyId": "H022",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Human Avatar Alchemy"
+              }
+            },
+            {
+              "familyId": "H023",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Human Body Alchemy"
+              }
+            },
+            {
+              "familyId": "H024",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Human Consciousness Alchemy"
+              }
+            },
+            {
+              "familyId": "H025",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Human Emotion Alchemy"
+              }
+            },
+            {
+              "familyId": "H026",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Human Heart Alchemy"
+              }
+            },
+            {
+              "familyId": "H027",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Human Intelligence Alchemy"
+              }
+            },
+            {
+              "familyId": "H028",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Human Mind Alchemy"
+              }
+            },
+            {
+              "familyId": "H029",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Human Sentience Alchemy"
+              }
+            },
+            {
+              "familyId": "H030",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Human Soul Alchemy"
+              }
+            },
+            {
+              "familyId": "H031",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Human Spirit Alchemy"
+              }
+            },
+            {
+              "familyId": "H032",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/Daemon Philosophy"
+              }
+            },
+            {
+              "familyId": "H033",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/The Golden Compass"
+              }
+            },
+            {
+              "familyId": "H034",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/The 12 Disciples of Christ"
+              }
+            },
+            {
+              "familyId": "H035",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/The 12 Zodiacs"
+              }
+            },
+            {
+              "familyId": "H036",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/The Element - Air"
+              }
+            },
+            {
+              "familyId": "H037",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/The Element - Earth"
+              }
+            },
+            {
+              "familyId": "H038",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/The Element - Fire"
+              }
+            },
+            {
+              "familyId": "H039",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/The Element - Spirit"
+              }
+            },
+            {
+              "familyId": "H040",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/The Element - Water"
+              }
+            },
+            {
+              "familyId": "H041",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/The Magnum Opus"
+              }
+            },
+            {
+              "familyId": "H042",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/The Philosopher's Stone"
+              }
+            },
+            {
+              "familyId": "H043",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "base.human-knowledge",
+                "path": "The UNIVERSALIS Research Suite Application/The Master Tablet of Human Knowledge/The Tesseract"
+              }
+            }
+          ]
+        },
+        {
+          "id": "meta",
+          "relationships": [
+            {
+              "familyId": "H001",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Formal Sciences"
+              }
+            },
+            {
+              "familyId": "H002",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Physical Sciences"
+              }
+            },
+            {
+              "familyId": "H003",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Life Sciences"
+              }
+            },
+            {
+              "familyId": "H004",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Earth, Space, and Planetary Sciences"
+              }
+            },
+            {
+              "familyId": "H005",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Environmental Sciences"
+              }
+            },
+            {
+              "familyId": "H006",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Agriculture, Food, and Resource Science"
+              }
+            },
+            {
+              "familyId": "H007",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Computer and Information Sciences"
+              }
+            },
+            {
+              "familyId": "H008",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Engineering and Technology"
+              }
+            },
+            {
+              "familyId": "H009",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Health Sciences"
+              }
+            },
+            {
+              "familyId": "H010",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Social Sciences"
+              }
+            },
+            {
+              "familyId": "H011",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Humanities"
+              }
+            },
+            {
+              "familyId": "H012",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Arts and Creative Expression"
+              }
+            },
+            {
+              "familyId": "H013",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Language and Communications"
+              }
+            },
+            {
+              "familyId": "H014",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Business and Economic Sciences"
+              }
+            },
+            {
+              "familyId": "H015",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Law and Governance"
+              }
+            },
+            {
+              "familyId": "H016",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Education and Learning Sciences"
+              }
+            },
+            {
+              "familyId": "H017",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Security and Protection Sciences"
+              }
+            },
+            {
+              "familyId": "H018",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Transportation and Infrastructure"
+              }
+            },
+            {
+              "familyId": "H019",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Human Development and Civilization"
+              }
+            },
+            {
+              "familyId": "H020",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Super-Knowledge Sciences"
+              }
+            },
+            {
+              "familyId": "H021",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Sentience Sciences"
+              }
+            },
+            {
+              "familyId": "H022",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Human Avatar Alchemy"
+              }
+            },
+            {
+              "familyId": "H023",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Human Body Alchemy"
+              }
+            },
+            {
+              "familyId": "H024",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Human Consciousness Alchemy"
+              }
+            },
+            {
+              "familyId": "H025",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Human Emotion Alchemy"
+              }
+            },
+            {
+              "familyId": "H026",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Human Heart Alchemy"
+              }
+            },
+            {
+              "familyId": "H027",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Human Intelligence Alchemy"
+              }
+            },
+            {
+              "familyId": "H028",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Human Mind Alchemy"
+              }
+            },
+            {
+              "familyId": "H029",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Human Sentience Alchemy"
+              }
+            },
+            {
+              "familyId": "H030",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Human Soul Alchemy"
+              }
+            },
+            {
+              "familyId": "H031",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Human Spirit Alchemy"
+              }
+            },
+            {
+              "familyId": "H032",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/Meta Daemon Philosophy"
+              }
+            },
+            {
+              "familyId": "H033",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/The Meta Golden Compass"
+              }
+            },
+            {
+              "familyId": "H034",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/The Meta 12 Disciples of Christ"
+              }
+            },
+            {
+              "familyId": "H035",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/The Meta 12 Zodiacs"
+              }
+            },
+            {
+              "familyId": "H036",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/The Meta Element - Air"
+              }
+            },
+            {
+              "familyId": "H037",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/The Meta Element - Earth"
+              }
+            },
+            {
+              "familyId": "H038",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/The Meta Element - Fire"
+              }
+            },
+            {
+              "familyId": "H039",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/The Meta Element - Spirit"
+              }
+            },
+            {
+              "familyId": "H040",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/The Meta Element - Water"
+              }
+            },
+            {
+              "familyId": "H041",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/The Meta Magnum Opus"
+              }
+            },
+            {
+              "familyId": "H042",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/The Meta Philosopher's Stone"
+              }
+            },
+            {
+              "familyId": "H043",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "meta.human-knowledge",
+                "path": "The UNIVERSALIS Meta Research Suite Application/The Master Meta Tablet of Human Knowledge/The Meta Tesseract"
+              }
+            }
+          ]
+        },
+        {
+          "id": "super",
+          "relationships": [
+            {
+              "familyId": "H001",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Formal Sciences"
+              }
+            },
+            {
+              "familyId": "H002",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Physical Sciences"
+              }
+            },
+            {
+              "familyId": "H003",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Life Sciences"
+              }
+            },
+            {
+              "familyId": "H004",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Earth, Space, and Planetary Sciences"
+              }
+            },
+            {
+              "familyId": "H005",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Environmental Sciences"
+              }
+            },
+            {
+              "familyId": "H006",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Agriculture, Food, and Resource Science"
+              }
+            },
+            {
+              "familyId": "H007",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Computer and Information Sciences"
+              }
+            },
+            {
+              "familyId": "H008",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Engineering and Technology"
+              }
+            },
+            {
+              "familyId": "H009",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Health Sciences"
+              }
+            },
+            {
+              "familyId": "H010",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Social Sciences"
+              }
+            },
+            {
+              "familyId": "H011",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Humanities"
+              }
+            },
+            {
+              "familyId": "H012",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Arts and Creative Expression"
+              }
+            },
+            {
+              "familyId": "H013",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Language and Communications"
+              }
+            },
+            {
+              "familyId": "H014",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Business and Economic Sciences"
+              }
+            },
+            {
+              "familyId": "H015",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Law and Governance"
+              }
+            },
+            {
+              "familyId": "H016",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Education and Learning Sciences"
+              }
+            },
+            {
+              "familyId": "H017",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Security and Protection Sciences"
+              }
+            },
+            {
+              "familyId": "H018",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Transportation and Infrastructure"
+              }
+            },
+            {
+              "familyId": "H019",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Human Development and Civilization"
+              }
+            },
+            {
+              "familyId": "H020",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Hyper-Knowledge Sciences"
+              }
+            },
+            {
+              "familyId": "H021",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Sentience Sciences"
+              }
+            },
+            {
+              "familyId": "H022",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Human Avatar Alchemy"
+              }
+            },
+            {
+              "familyId": "H023",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Human Body Alchemy"
+              }
+            },
+            {
+              "familyId": "H024",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Human Consciousness Alchemy"
+              }
+            },
+            {
+              "familyId": "H025",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Human Emotion Alchemy"
+              }
+            },
+            {
+              "familyId": "H026",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Human Heart Alchemy"
+              }
+            },
+            {
+              "familyId": "H027",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Human Intelligence Alchemy"
+              }
+            },
+            {
+              "familyId": "H028",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Human Mind Alchemy"
+              }
+            },
+            {
+              "familyId": "H029",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Human Sentience Alchemy"
+              }
+            },
+            {
+              "familyId": "H030",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Human Soul Alchemy"
+              }
+            },
+            {
+              "familyId": "H031",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Human Spirit Alchemy"
+              }
+            },
+            {
+              "familyId": "H032",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/Super Daemon Philosophy"
+              }
+            },
+            {
+              "familyId": "H033",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/The Super Golden Compass"
+              }
+            },
+            {
+              "familyId": "H034",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/The Super 12 Disciples of Christ"
+              }
+            },
+            {
+              "familyId": "H035",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/The Super 12 Zodiacs"
+              }
+            },
+            {
+              "familyId": "H036",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/The Super Element - Air"
+              }
+            },
+            {
+              "familyId": "H037",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/The Super Element - Earth"
+              }
+            },
+            {
+              "familyId": "H038",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/The Super Element - Fire"
+              }
+            },
+            {
+              "familyId": "H039",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/The Super Element - Spirit"
+              }
+            },
+            {
+              "familyId": "H040",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/The Super Element - Water"
+              }
+            },
+            {
+              "familyId": "H041",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/The Super Magnum Opus"
+              }
+            },
+            {
+              "familyId": "H042",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/The Super Philosopher's Stone"
+              }
+            },
+            {
+              "familyId": "H043",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "super.human-knowledge",
+                "path": "The UNIVERSALIS Super Research Suite Application/The Master Super Tablet of Human Knowledge/The Super Tesseract"
+              }
+            }
+          ]
+        },
+        {
+          "id": "hyper",
+          "relationships": [
+            {
+              "familyId": "H001",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Formal Sciences"
+              }
+            },
+            {
+              "familyId": "H002",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Physical Sciences"
+              }
+            },
+            {
+              "familyId": "H003",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Life Sciences"
+              }
+            },
+            {
+              "familyId": "H004",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Earth, Space, and Planetary Sciences"
+              }
+            },
+            {
+              "familyId": "H005",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Environmental Sciences"
+              }
+            },
+            {
+              "familyId": "H006",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Agriculture, Food, and Resource Science"
+              }
+            },
+            {
+              "familyId": "H007",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Computer and Information Sciences"
+              }
+            },
+            {
+              "familyId": "H008",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Engineering and Technology"
+              }
+            },
+            {
+              "familyId": "H009",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Health Sciences"
+              }
+            },
+            {
+              "familyId": "H010",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Social Sciences"
+              }
+            },
+            {
+              "familyId": "H011",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Humanities"
+              }
+            },
+            {
+              "familyId": "H012",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Arts and Creative Expression"
+              }
+            },
+            {
+              "familyId": "H013",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Language and Communications"
+              }
+            },
+            {
+              "familyId": "H014",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Business and Economic Sciences"
+              }
+            },
+            {
+              "familyId": "H015",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Law and Governance"
+              }
+            },
+            {
+              "familyId": "H016",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Education and Learning Sciences"
+              }
+            },
+            {
+              "familyId": "H017",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Security and Protection Sciences"
+              }
+            },
+            {
+              "familyId": "H018",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Transportation and Infrastructure"
+              }
+            },
+            {
+              "familyId": "H019",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Human Development and Civilization"
+              }
+            },
+            {
+              "familyId": "H020",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Ultra-Knowledge Sciences"
+              }
+            },
+            {
+              "familyId": "H021",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Sentience Sciences"
+              }
+            },
+            {
+              "familyId": "H022",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Human Avatar Alchemy"
+              }
+            },
+            {
+              "familyId": "H023",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Human Body Alchemy"
+              }
+            },
+            {
+              "familyId": "H024",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Human Consciousness Alchemy"
+              }
+            },
+            {
+              "familyId": "H025",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Human Emotion Alchemy"
+              }
+            },
+            {
+              "familyId": "H026",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Human Heart Alchemy"
+              }
+            },
+            {
+              "familyId": "H027",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Human Intelligence Alchemy"
+              }
+            },
+            {
+              "familyId": "H028",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Human Mind Alchemy"
+              }
+            },
+            {
+              "familyId": "H029",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Human Sentience Alchemy"
+              }
+            },
+            {
+              "familyId": "H030",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Human Soul Alchemy"
+              }
+            },
+            {
+              "familyId": "H031",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Human Spirit Alchemy"
+              }
+            },
+            {
+              "familyId": "H032",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/Hyper Daemon Philosophy"
+              }
+            },
+            {
+              "familyId": "H033",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/The Hyper Golden Compass"
+              }
+            },
+            {
+              "familyId": "H034",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/The Hyper 12 Disciples of Christ"
+              }
+            },
+            {
+              "familyId": "H035",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/The Hyper 12 Zodiacs"
+              }
+            },
+            {
+              "familyId": "H036",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/The Hyper Element - Air"
+              }
+            },
+            {
+              "familyId": "H037",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/The Hyper Element - Earth"
+              }
+            },
+            {
+              "familyId": "H038",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/The Hyper Element - Fire"
+              }
+            },
+            {
+              "familyId": "H039",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/The Hyper Element - Spirit"
+              }
+            },
+            {
+              "familyId": "H040",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/The Hyper Element - Water"
+              }
+            },
+            {
+              "familyId": "H041",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/The Hyper Magnum Opus"
+              }
+            },
+            {
+              "familyId": "H042",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/The Hyper Philosopher's Stone"
+              }
+            },
+            {
+              "familyId": "H043",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "hyper.human-knowledge",
+                "path": "The UNIVERSALIS Hyper Research Suite Application/The Master Hyper Tablet of Human Knowledge/The Hyper Tesseract"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ultra",
+          "relationships": [
+            {
+              "familyId": "H001",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Formal Sciences"
+              }
+            },
+            {
+              "familyId": "H002",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Physical Sciences"
+              }
+            },
+            {
+              "familyId": "H003",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Life Sciences"
+              }
+            },
+            {
+              "familyId": "H004",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Earth, Space, and Planetary Sciences"
+              }
+            },
+            {
+              "familyId": "H005",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Environmental Sciences"
+              }
+            },
+            {
+              "familyId": "H006",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Agriculture, Food, and Resource Science"
+              }
+            },
+            {
+              "familyId": "H007",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Computer and Information Sciences"
+              }
+            },
+            {
+              "familyId": "H008",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Engineering and Technology"
+              }
+            },
+            {
+              "familyId": "H009",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Health Sciences"
+              }
+            },
+            {
+              "familyId": "H010",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Social Sciences"
+              }
+            },
+            {
+              "familyId": "H011",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Humanities"
+              }
+            },
+            {
+              "familyId": "H012",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Arts and Creative Expression"
+              }
+            },
+            {
+              "familyId": "H013",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Language and Communications"
+              }
+            },
+            {
+              "familyId": "H014",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Business and Economic Sciences"
+              }
+            },
+            {
+              "familyId": "H015",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Law and Governance"
+              }
+            },
+            {
+              "familyId": "H016",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Education and Learning Sciences"
+              }
+            },
+            {
+              "familyId": "H017",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Security and Protection Sciences"
+              }
+            },
+            {
+              "familyId": "H018",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Transportation and Infrastructure"
+              }
+            },
+            {
+              "familyId": "H019",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Human Development and Civilization"
+              }
+            },
+            {
+              "familyId": "H020",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Quantum-Knowledge Sciences"
+              }
+            },
+            {
+              "familyId": "H021",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Sentience Sciences"
+              }
+            },
+            {
+              "familyId": "H022",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Human Avatar Alchemy"
+              }
+            },
+            {
+              "familyId": "H023",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Human Body Alchemy"
+              }
+            },
+            {
+              "familyId": "H024",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Human Consciousness Alchemy"
+              }
+            },
+            {
+              "familyId": "H025",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Human Emotion Alchemy"
+              }
+            },
+            {
+              "familyId": "H026",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Human Heart Alchemy"
+              }
+            },
+            {
+              "familyId": "H027",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Human Intelligence Alchemy"
+              }
+            },
+            {
+              "familyId": "H028",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Human Mind Alchemy"
+              }
+            },
+            {
+              "familyId": "H029",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Human Sentience Alchemy"
+              }
+            },
+            {
+              "familyId": "H030",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Human Soul Alchemy"
+              }
+            },
+            {
+              "familyId": "H031",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Human Spirit Alchemy"
+              }
+            },
+            {
+              "familyId": "H032",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/Ultra Daemon Philosophy"
+              }
+            },
+            {
+              "familyId": "H033",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/The Ultra Golden Compass"
+              }
+            },
+            {
+              "familyId": "H034",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/The Ultra 12 Disciples of Christ"
+              }
+            },
+            {
+              "familyId": "H035",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/The Ultra 12 Zodiacs"
+              }
+            },
+            {
+              "familyId": "H036",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/The Ultra Element - Air"
+              }
+            },
+            {
+              "familyId": "H037",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/The Ultra Element - Earth"
+              }
+            },
+            {
+              "familyId": "H038",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/The Ultra Element - Fire"
+              }
+            },
+            {
+              "familyId": "H039",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/The Ultra Element - Spirit"
+              }
+            },
+            {
+              "familyId": "H040",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/The Ultra Element - Water"
+              }
+            },
+            {
+              "familyId": "H041",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/The Ultra Magnum Opus"
+              }
+            },
+            {
+              "familyId": "H042",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/The Ultra Philosopher's Stone"
+              }
+            },
+            {
+              "familyId": "H043",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "ultra.human-knowledge",
+                "path": "The UNIVERSALIS Ultra Research Suite Application/The Master Ultra Tablet of Human Knowledge/The Ultra Tesseract"
+              }
+            }
+          ]
+        },
+        {
+          "id": "quantum",
+          "relationships": [
+            {
+              "familyId": "H001",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Formal Sciences"
+              }
+            },
+            {
+              "familyId": "H002",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Physical Sciences"
+              }
+            },
+            {
+              "familyId": "H003",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Life Sciences"
+              }
+            },
+            {
+              "familyId": "H004",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Earth, Space, and Planetary Sciences"
+              }
+            },
+            {
+              "familyId": "H005",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Environmental Sciences"
+              }
+            },
+            {
+              "familyId": "H006",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Agriculture, Food, and Resource Science"
+              }
+            },
+            {
+              "familyId": "H007",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Computer and Information Sciences"
+              }
+            },
+            {
+              "familyId": "H008",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Engineering and Technology"
+              }
+            },
+            {
+              "familyId": "H009",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Health Sciences"
+              }
+            },
+            {
+              "familyId": "H010",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Social Sciences"
+              }
+            },
+            {
+              "familyId": "H011",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Humanities"
+              }
+            },
+            {
+              "familyId": "H012",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Arts and Creative Expression"
+              }
+            },
+            {
+              "familyId": "H013",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Language and Communications"
+              }
+            },
+            {
+              "familyId": "H014",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Business and Economic Sciences"
+              }
+            },
+            {
+              "familyId": "H015",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Law and Governance"
+              }
+            },
+            {
+              "familyId": "H016",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Education and Learning Sciences"
+              }
+            },
+            {
+              "familyId": "H017",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Security and Protection Sciences"
+              }
+            },
+            {
+              "familyId": "H018",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Transportation and Infrastructure"
+              }
+            },
+            {
+              "familyId": "H019",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Human Development and Civilization"
+              }
+            },
+            {
+              "familyId": "H020",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Magic-Knowledge Sciences"
+              }
+            },
+            {
+              "familyId": "H021",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Sentience Sciences"
+              }
+            },
+            {
+              "familyId": "H022",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Human Avatar Alchemy"
+              }
+            },
+            {
+              "familyId": "H023",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Human Body Alchemy"
+              }
+            },
+            {
+              "familyId": "H024",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Human Consciousness Alchemy"
+              }
+            },
+            {
+              "familyId": "H025",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Human Emotion Alchemy"
+              }
+            },
+            {
+              "familyId": "H026",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Human Heart Alchemy"
+              }
+            },
+            {
+              "familyId": "H027",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Human Intelligence Alchemy"
+              }
+            },
+            {
+              "familyId": "H028",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Human Mind Alchemy"
+              }
+            },
+            {
+              "familyId": "H029",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Human Sentience Alchemy"
+              }
+            },
+            {
+              "familyId": "H030",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Human Soul Alchemy"
+              }
+            },
+            {
+              "familyId": "H031",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Human Spirit Alchemy"
+              }
+            },
+            {
+              "familyId": "H032",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/Quantum Daemon Philosophy"
+              }
+            },
+            {
+              "familyId": "H033",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/The Quantum Golden Compass"
+              }
+            },
+            {
+              "familyId": "H034",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/The Quantum 12 Disciples of Christ"
+              }
+            },
+            {
+              "familyId": "H035",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/The Quantum 12 Zodiacs"
+              }
+            },
+            {
+              "familyId": "H036",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/The Quantum Element - Air"
+              }
+            },
+            {
+              "familyId": "H037",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/The Quantum Element - Earth"
+              }
+            },
+            {
+              "familyId": "H038",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/The Quantum Element - Fire"
+              }
+            },
+            {
+              "familyId": "H039",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/The Quantum Element - Spirit"
+              }
+            },
+            {
+              "familyId": "H040",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/The Quantum Element - Water"
+              }
+            },
+            {
+              "familyId": "H041",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/The Quantum Magnum Opus"
+              }
+            },
+            {
+              "familyId": "H042",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/The Quantum Philosopher's Stone"
+              }
+            },
+            {
+              "familyId": "H043",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "quantum.human-knowledge",
+                "path": "The UNIVERSALIS Quantum Research Suite Application/The Master Quantum Tablet of Human Knowledge/The Quantum Tesseract"
+              }
+            }
+          ]
+        },
+        {
+          "id": "magic",
+          "relationships": [
+            {
+              "familyId": "H001",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Formal Sciences"
+              }
+            },
+            {
+              "familyId": "H002",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Physical Sciences"
+              }
+            },
+            {
+              "familyId": "H003",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Life Sciences"
+              }
+            },
+            {
+              "familyId": "H004",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Earth, Space, and Planetary Sciences"
+              }
+            },
+            {
+              "familyId": "H005",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Environmental Sciences"
+              }
+            },
+            {
+              "familyId": "H006",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Agriculture, Food, and Resource Science"
+              }
+            },
+            {
+              "familyId": "H007",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Computer and Information Sciences"
+              }
+            },
+            {
+              "familyId": "H008",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Engineering and Technology"
+              }
+            },
+            {
+              "familyId": "H009",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Health Sciences"
+              }
+            },
+            {
+              "familyId": "H010",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Social Sciences"
+              }
+            },
+            {
+              "familyId": "H011",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Humanities"
+              }
+            },
+            {
+              "familyId": "H012",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Arts and Creative Expression"
+              }
+            },
+            {
+              "familyId": "H013",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Language and Communications"
+              }
+            },
+            {
+              "familyId": "H014",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Business and Economic Sciences"
+              }
+            },
+            {
+              "familyId": "H015",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Law and Governance"
+              }
+            },
+            {
+              "familyId": "H016",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Education and Learning Sciences"
+              }
+            },
+            {
+              "familyId": "H017",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Security and Protection Sciences"
+              }
+            },
+            {
+              "familyId": "H018",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Transportation and Infrastructure"
+              }
+            },
+            {
+              "familyId": "H019",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Human Development and Civilization"
+              }
+            },
+            {
+              "familyId": "H020",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Transformative-Knowledge Sciences"
+              }
+            },
+            {
+              "familyId": "H021",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Sentience Sciences"
+              }
+            },
+            {
+              "familyId": "H022",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Human Avatar Alchemy"
+              }
+            },
+            {
+              "familyId": "H023",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Human Body Alchemy"
+              }
+            },
+            {
+              "familyId": "H024",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Human Consciousness Alchemy"
+              }
+            },
+            {
+              "familyId": "H025",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Human Emotion Alchemy"
+              }
+            },
+            {
+              "familyId": "H026",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Human Heart Alchemy"
+              }
+            },
+            {
+              "familyId": "H027",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Human Intelligence Alchemy"
+              }
+            },
+            {
+              "familyId": "H028",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Human Mind Alchemy"
+              }
+            },
+            {
+              "familyId": "H029",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Human Sentience Alchemy"
+              }
+            },
+            {
+              "familyId": "H030",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Human Soul Alchemy"
+              }
+            },
+            {
+              "familyId": "H031",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Human Spirit Alchemy"
+              }
+            },
+            {
+              "familyId": "H032",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/Magic Daemon Philosophy"
+              }
+            },
+            {
+              "familyId": "H033",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/The Magic Golden Compass"
+              }
+            },
+            {
+              "familyId": "H034",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/The Magic 12 Disciples of Christ"
+              }
+            },
+            {
+              "familyId": "H035",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/The Magic 12 Zodiacs"
+              }
+            },
+            {
+              "familyId": "H036",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/The Magic Element - Air"
+              }
+            },
+            {
+              "familyId": "H037",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/The Magic Element - Earth"
+              }
+            },
+            {
+              "familyId": "H038",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/The Magic Element - Fire"
+              }
+            },
+            {
+              "familyId": "H039",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/The Magic Element - Spirit"
+              }
+            },
+            {
+              "familyId": "H040",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/The Magic Element - Water"
+              }
+            },
+            {
+              "familyId": "H041",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/The Magic Magnum Opus"
+              }
+            },
+            {
+              "familyId": "H042",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/The Magic Philosopher's Stone"
+              }
+            },
+            {
+              "familyId": "H043",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "magic.human-knowledge",
+                "path": "The UNIVERSALIS Magic Research Suite Application/The Master Magic Tablet of Human Knowledge/The Magic Tesseract"
+              }
+            }
+          ]
+        },
+        {
+          "id": "transformative",
+          "relationships": [
+            {
+              "familyId": "H001",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Formal Sciences"
+              }
+            },
+            {
+              "familyId": "H002",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Physical Sciences"
+              }
+            },
+            {
+              "familyId": "H003",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Life Sciences"
+              }
+            },
+            {
+              "familyId": "H004",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Earth, Space, and Planetary Sciences"
+              }
+            },
+            {
+              "familyId": "H005",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Environmental Sciences"
+              }
+            },
+            {
+              "familyId": "H006",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Agriculture, Food, and Resource Science"
+              }
+            },
+            {
+              "familyId": "H007",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Computer and Information Sciences"
+              }
+            },
+            {
+              "familyId": "H008",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Engineering and Technology"
+              }
+            },
+            {
+              "familyId": "H009",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Health Sciences"
+              }
+            },
+            {
+              "familyId": "H010",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Social Sciences"
+              }
+            },
+            {
+              "familyId": "H011",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Humanities"
+              }
+            },
+            {
+              "familyId": "H012",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Arts and Creative Expression"
+              }
+            },
+            {
+              "familyId": "H013",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Language and Communications"
+              }
+            },
+            {
+              "familyId": "H014",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Business and Economic Sciences"
+              }
+            },
+            {
+              "familyId": "H015",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Law and Governance"
+              }
+            },
+            {
+              "familyId": "H016",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Education and Learning Sciences"
+              }
+            },
+            {
+              "familyId": "H017",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Security and Protection Sciences"
+              }
+            },
+            {
+              "familyId": "H018",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Transportation and Infrastructure"
+              }
+            },
+            {
+              "familyId": "H019",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Human Development and Civilization"
+              }
+            },
+            {
+              "familyId": "H020",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/TBD-Knowledge Sciences"
+              }
+            },
+            {
+              "familyId": "H021",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Sentience Sciences"
+              }
+            },
+            {
+              "familyId": "H022",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Human Avatar Alchemy"
+              }
+            },
+            {
+              "familyId": "H023",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Human Body Alchemy"
+              }
+            },
+            {
+              "familyId": "H024",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Human Consciousness Alchemy"
+              }
+            },
+            {
+              "familyId": "H025",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Human Emotion Alchemy"
+              }
+            },
+            {
+              "familyId": "H026",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Human Heart Alchemy"
+              }
+            },
+            {
+              "familyId": "H027",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Human Intelligence Alchemy"
+              }
+            },
+            {
+              "familyId": "H028",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Human Mind Alchemy"
+              }
+            },
+            {
+              "familyId": "H029",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Human Sentience Alchemy"
+              }
+            },
+            {
+              "familyId": "H030",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Human Soul Alchemy"
+              }
+            },
+            {
+              "familyId": "H031",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Human Spirit Alchemy"
+              }
+            },
+            {
+              "familyId": "H032",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/Transformative Daemon Philosophy"
+              }
+            },
+            {
+              "familyId": "H033",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/The Transformative Golden Compass"
+              }
+            },
+            {
+              "familyId": "H034",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/The Transformative 12 Disciples of Christ"
+              }
+            },
+            {
+              "familyId": "H035",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/The Transformative 12 Zodiacs"
+              }
+            },
+            {
+              "familyId": "H036",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/The Transformative Element - Air"
+              }
+            },
+            {
+              "familyId": "H037",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/The Transformative Element - Earth"
+              }
+            },
+            {
+              "familyId": "H038",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/The Transformative Element - Fire"
+              }
+            },
+            {
+              "familyId": "H039",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/The Transformative Element - Spirit"
+              }
+            },
+            {
+              "familyId": "H040",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/The Transformative Element - Water"
+              }
+            },
+            {
+              "familyId": "H041",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/The Transformative Magnum Opus"
+              }
+            },
+            {
+              "familyId": "H042",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/The Transformative Philosopher's Stone"
+              }
+            },
+            {
+              "familyId": "H043",
+              "applicability": "pending",
+              "reference": {
+                "collectionId": "transformative.human-knowledge",
+                "path": "The UNIVERSALIS Transformative Research Suite Application/The Master Transformative Tablet of Human Knowledge/The Transformative Tesseract"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

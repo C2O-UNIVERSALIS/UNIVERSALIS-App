@@ -1,0 +1,103 @@
+{
+  "edition": "UNIVERSALIS",
+  "version": "0.1.0-dev",
+  "platform": "win32-x64",
+  "archive": "universalis-0.1.0-dev-win-x64.zip",
+  "files": [
+    {
+      "path": "LICENSE-Apache-2.0.txt",
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
+      "license": "Apache-2.0 license text"
+    },
+    {
+      "path": "LICENSING.md",
+      "sha256": "cdab56268313357925865bf23dc5e9ff48af21b25e50b7bdda1ccee2ff1ea491",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "README.md",
+      "sha256": "52eaa93a59e898c62c24e7b65edf124e3e3c2a00f2dc6a64ddf3648d2c4fdb71",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "app/app.js",
+      "sha256": "87ab0453eb6887523a8febc3d7842c8bebf6fd5b6156531e1c252c3cc6944066",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "app/connect-peer.mjs",
+      "sha256": "09d0bb4cb746675211ae0cf5e6835d1e63b690cf69831986afaa6038f9ab4bd8",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "app/connection-v1.mjs",
+      "sha256": "670eb0679ad0a9206e6d89626020629d0dd2aa2bf0f333554e967b41d7292836",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "app/edition.json",
+      "sha256": "e2488c8351c344eac0ab58dd067b98a3d3ec3cd106c99450b90e28dc81fc7d90",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "app/file-index.mjs",
+      "sha256": "c5cf2c7a475037bc398aaa229342d9c608a26de6da6574a76515ee0eff926b64",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "app/index.html",
+      "sha256": "db069a6de5f5696be15b73908671cc7db84273d0be8b0aca7b4e9100973896cf",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "app/knowledge-navigation.mjs",
+      "sha256": "0aeddf5662393771aad7a24a1f82fb67f230233a021d03756bdb8d88e64d020e",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "app/profile.mjs",
+      "sha256": "045b6a6bad292cedadeb0c823dfe3aacf9e74efe5d1a13d0d71061b9eb318798",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "app/research-artifacts.mjs",
+      "sha256": "37cebc2b46ea85b8ba4561879f95e529dd324bd7945b81dcb95b912b1e06356f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "app/schema.mjs",
+      "sha256": "82489c842a8c10939ec67b8ae9b0b0c6c5764309eb08db0cc2f3127d3852f62d",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "app/server.mjs",
+      "sha256": "9acd1269e65a01c9682b98dab9bcf0c814bfd995fe477e61828480ac876ec806",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "app/style.css",
+      "sha256": "2bd558df2cdecf137dcdfd41e0a69b81005b13758e16723a9f6dc6a6b276f28e",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "connection-v1.json",
+      "sha256": "212baaa37cd0a2ed6db8980261926063e65bddac356378afd33244b74f9e7da7",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "preview.cmd",
+      "sha256": "0e887d9a26e51a61c953046707b981812e22565bc7b15f887abdfbc42a5cfc2b",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "runtime/LICENSE",
+      "sha256": "ed34dd8e3f0a78dbaf00d0444ce8e285b015b765379c2e17880455f70370f8e9",
+      "license": "Upstream Node.js and bundled third-party terms"
+    },
+    {
+      "path": "runtime/node.exe",
+      "sha256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+      "license": "Upstream Node.js and bundled third-party terms"
+    }
+  ]
+}
